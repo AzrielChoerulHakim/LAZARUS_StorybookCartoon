@@ -3,49 +3,37 @@
   "orchestrationVersion": 1,
   "project": {
     "repository": "AzrielChoerulHakim/LAZARUS_StorybookCartoon",
-    "baseCommit": "833a359581107b5876933b1025009a392de97675",
+    "baseCommit": "ff6f4e68c35836bb1c48a1b39397803eb12711f6",
     "osRevision": "cacef5a60ecea38914084dce758e61fa4b8dc7f2"
   },
   "task": {
-    "type": "visual-revision",
-    "objective": "Owner-authorized clean rebuild of existing Storybook Cartoon direction",
+    "type": "bugfix",
+    "objective": "Restore SVG rendering rejected by browser XML parser",
     "surfaces": [
-      "UI",
-      "copy",
-      "illustration",
-      "motion"
+      "static assets",
+      "browser QA",
+      "deployment packaging"
     ],
     "paths": [
-      "index.html",
-      "style.css",
-      "app.js",
       "assets/",
-      "tests/",
-      "README.md",
+      "index.html",
+      "tests/assets.py",
+      "tests/browser.mjs",
       ".github/workflows/browser-qa.yml",
-      "STORYBOOK_R6.md",
-      "DESIGN_DECISIONS.md",
-      "TYPE_SPEC.md",
-      "TONE_OF_VOICE.md",
-      "MOBILE_VISUAL_QA.md",
-      "type-specimens.html",
-      "scroll-plan.json",
-      "reference-engineering-plan.json",
-      "execution-plan.json"
+      "execution-plan.json",
+      "STORYBOOK_R6_FIX1.md"
     ],
     "preserve": [
-      "Fictional Nara",
-      "Licensed reference photo",
-      "Three concepts",
-      "Gallery and official CTA"
+      "Existing R6 composition and character artwork",
+      "Photo and credits",
+      "Gallery navigation",
+      "Native scroll and minimal motion"
     ],
     "acceptance": [
-      "Clear editorial hierarchy",
-      "Recurring original Pipit",
-      "Native scroll",
-      "Reduced motion",
-      "No layered legacy code",
-      "Browser regressions"
+      "No duplicate XML attributes",
+      "All seven SVGs parse and decode",
+      "All local runtime files exist in publish bundle",
+      "Browser and deployment QA pass"
     ]
   },
   "visual": {
@@ -70,13 +58,11 @@
   },
   "qa": {
     "commit": "",
-    "environment": "GitHub connector source checks only",
+    "environment": "GitHub source + prior failed browser run; current CI pending",
     "checks": [],
     "limitations": [
-      "No local checkout",
-      "No rendered evidence",
-      "No execution gate run",
-      "Browser CI pending"
+      "No direct browser runtime in current host",
+      "Formal OS execution gate not run"
     ]
   },
   "engineering": {
@@ -92,15 +78,15 @@
       }
     ],
     "rollback": {
-      "sourceCommit": "833a359581107b5876933b1025009a392de97675",
-      "procedure": "Revert R6 commit on main",
+      "sourceCommit": "ff6f4e68c35836bb1c48a1b39397803eb12711f6",
+      "procedure": "Revert fix commit if necessary; baseline has invalid SVG, so fix forward preferred",
       "trigger": "Regression or user rejection",
       "dataRecovery": "None; static site"
     },
     "regression": {
       "mode": "existing-regression",
-      "reason": "Rebuild suite for actual R6 sections; not executed in connector",
-      "evidence": "tests/browser.mjs"
+      "reason": "Existing browser decode failure in run 47999021386; source reproduction counts duplicate attributes; new strict XML parser preflight and decode reporting",
+      "evidence": "tests/assets.py"
     },
     "commands": [],
     "security": {

@@ -9,7 +9,7 @@ try {
       const page=await browser.newPage({viewport:{width,height},reducedMotion:motion});
       const errors=[];page.on('pageerror',e=>errors.push(e.message));
       await page.goto('http://127.0.0.1:8000/',{waitUntil:'domcontentloaded'});
-      assert.equal(await page.locator('html').getAttribute('data-release'),'storybook-rebuilt-r6-20261208');
+      assert.equal(await page.locator('html').getAttribute('data-release'),'storybook-rebuilt-r6-fix1-20261208');
       assert.equal(await page.locator('header .gallery').getAttribute('href'),'https://lazarusdev.vercel.app/#desain');
       assert.equal(await page.locator('.project').count(),3);
       assert.match(await page.locator('.portrait-photo figcaption').innerText(),/bukan Nara/);
@@ -19,8 +19,14 @@ try {
         assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'overflow '+width+' '+id);
         if((width===320||width===390))await page.locator('#'+id).screenshot({path:'proof/'+id+'-'+width+'-'+motion+'.png'});
       }
+      assert.equal(await page.locator('h1').evaluate(el=>getComputedStyle(el).fontFamily.split(',')[0].trim()),'Georgia','stylesheet must load');
       const assets=await page.locator('img[src^="assets/"]').all();
-      for(const asset of assets){await asset.scrollIntoViewIfNeeded();await asset.evaluate(img=>img.decode());assert(await asset.evaluate(img=>img.naturalWidth>0))}
+      for(const asset of assets){
+        const src=await asset.getAttribute('src');
+        await asset.scrollIntoViewIfNeeded();
+        try { await asset.evaluate(img=>img.decode()); } catch(e) { throw new Error('Cannot decode '+src+': '+e.message); }
+        assert(await asset.evaluate(img=>img.naturalWidth>0),'Broken '+src);
+      }
       await page.locator('nav a[href="#work"]').click();await page.waitForFunction(()=>location.hash==='#work');
       for(const d of await page.locator('.project details').all()){await d.locator('summary').click();assert.equal(await d.getAttribute('open'),'');await d.locator('summary').click();assert.equal(await d.getAttribute('open'),null)}
       assert.equal(await page.locator('#contact a.button').getAttribute('href'),'https://lazarusdev.vercel.app/');
