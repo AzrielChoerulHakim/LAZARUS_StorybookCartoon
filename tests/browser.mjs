@@ -9,7 +9,7 @@ try {
       const page=await browser.newPage({viewport:{width,height},reducedMotion:motion});
       const errors=[];page.on('pageerror',e=>errors.push(e.message));
       await page.goto('http://127.0.0.1:8000/',{waitUntil:'domcontentloaded'});
-      assert.equal(await page.locator('html').getAttribute('data-release'),'storybook-rebuilt-r6-fix1-20261208');
+      assert.equal(await page.locator('html').getAttribute('data-release'),'storybook-rebuilt-r6-fix2-20261208');
       assert.equal(await page.locator('header .gallery').getAttribute('href'),'https://lazarusdev.vercel.app/#desain');
       assert.equal(await page.locator('.project').count(),3);
       assert.match(await page.locator('.portrait-photo figcaption').innerText(),/bukan Nara/);

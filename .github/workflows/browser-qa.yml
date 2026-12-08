@@ -17,7 +17,9 @@ jobs:
       - run: npm install --no-save playwright
       - run: npx playwright install --with-deps chromium
       - run: |
-          python3 -m http.server 8000 > /tmp/storybook-server.log 2>&1 &
+          sh scripts/build.sh
+          python3 tests/assets.py public
+          python3 -m http.server 8000 --directory public > /tmp/storybook-server.log 2>&1 &
           node tests/browser.mjs
       - uses: actions/upload-artifact@v4
         if: always()
@@ -46,12 +48,9 @@ jobs:
       - uses: actions/configure-pages@v5
       - name: Prepare public artifact
         run: |
-          mkdir -p public
-          cp index.html style.css app.js public/
-          cp -R assets public/assets
-          touch public/.nojekyll
+          sh scripts/build.sh
           python3 tests/assets.py public
-          grep -q 'data-release="storybook-rebuilt-r6-fix1-20261208"' public/index.html
+          grep -q 'data-release="storybook-rebuilt-r6-fix2-20261208"' public/index.html
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
@@ -63,7 +62,7 @@ jobs:
           PAGE_URL: ${{ steps.deployment.outputs.page_url }}
         run: |
           for attempt in 1 2 3 4 5 6; do
-            if curl --fail --silent --show-error --location --max-time 20 --header 'Cache-Control: no-cache' "${PAGE_URL}?release=storybook-rebuilt-r6-fix1-20261208&attempt=${attempt}" | grep -q 'data-release="storybook-rebuilt-r6-fix1-20261208"'; then
+            if curl --fail --silent --show-error --location --max-time 20 --header 'Cache-Control: no-cache' "${PAGE_URL}?release=storybook-rebuilt-r6-fix2-20261208&attempt=${attempt}" | grep -q 'data-release="storybook-rebuilt-r6-fix2-20261208"'; then
               echo 'Verified: public website contains current release'
               exit 0
             fi

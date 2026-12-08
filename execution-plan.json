@@ -3,25 +3,25 @@
   "orchestrationVersion": 1,
   "project": {
     "repository": "AzrielChoerulHakim/LAZARUS_StorybookCartoon",
-    "baseCommit": "ff6f4e68c35836bb1c48a1b39397803eb12711f6",
+    "baseCommit": "a8191b54eca8c3176210ae4b42cae9f96202d034",
     "osRevision": "cacef5a60ecea38914084dce758e61fa4b8dc7f2"
   },
   "task": {
     "type": "bugfix",
-    "objective": "Restore SVG rendering rejected by browser XML parser",
+    "objective": "Restore public Vercel asset availability; same validated static build on both hosts",
     "surfaces": [
       "static assets",
       "browser QA",
       "deployment packaging"
     ],
     "paths": [
-      "assets/",
       "index.html",
-      "tests/assets.py",
-      "tests/browser.mjs",
+      "vercel.json",
+      "scripts/build.sh",
       ".github/workflows/browser-qa.yml",
+      "tests/browser.mjs",
       "execution-plan.json",
-      "STORYBOOK_R6_FIX1.md"
+      "STORYBOOK_R6_FIX2.md"
     ],
     "preserve": [
       "Existing R6 composition and character artwork",
@@ -30,10 +30,9 @@
       "Native scroll and minimal motion"
     ],
     "acceptance": [
-      "No duplicate XML attributes",
-      "All seven SVGs parse and decode",
-      "All local runtime files exist in publish bundle",
-      "Browser and deployment QA pass"
+      "Vercel HTML, CSS, JS and seven SVG paths return 200",
+      "Identical complete public directory on both hosts",
+      "Existing browser QA passes against packaged output"
     ]
   },
   "visual": {
@@ -58,11 +57,10 @@
   },
   "qa": {
     "commit": "",
-    "environment": "GitHub source + prior failed browser run; current CI pending",
+    "environment": "Vercel production HTTP probes and GitHub Actions baseline",
     "checks": [],
     "limitations": [
-      "No direct browser runtime in current host",
-      "Formal OS execution gate not run"
+      "New production/browser verification pending; no direct physical device test"
     ]
   },
   "engineering": {
@@ -78,15 +76,15 @@
       }
     ],
     "rollback": {
-      "sourceCommit": "ff6f4e68c35836bb1c48a1b39397803eb12711f6",
+      "sourceCommit": "a8191b54eca8c3176210ae4b42cae9f96202d034",
       "procedure": "Revert fix commit if necessary; baseline has invalid SVG, so fix forward preferred",
       "trigger": "Regression or user rejection",
       "dataRecovery": "None; static site"
     },
     "regression": {
       "mode": "existing-regression",
-      "reason": "Existing browser decode failure in run 47999021386; source reproduction counts duplicate attributes; new strict XML parser preflight and decode reporting",
-      "evidence": "tests/assets.py"
+      "reason": "Prior browser and Pages QA passed; direct Vercel HTTP fetch confirmed seven production SVG URLs 404. Build shared output explicitly and test packaged artifact.",
+      "evidence": "STORYBOOK_R6_FIX2.md"
     },
     "commands": [],
     "security": {

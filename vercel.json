@@ -1,0 +1,6 @@
+{
+  "framework": null,
+  "buildCommand": "sh scripts/build.sh",
+  "outputDirectory": "public",
+  "installCommand": "echo 'Static site: no dependencies'"
+}
