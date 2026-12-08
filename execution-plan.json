@@ -3,36 +3,40 @@
   "orchestrationVersion": 1,
   "project": {
     "repository": "AzrielChoerulHakim/LAZARUS_StorybookCartoon",
-    "baseCommit": "a8191b54eca8c3176210ae4b42cae9f96202d034",
+    "baseCommit": "8b98d521df47fe5ecfd4c983c97127dfc91df62e",
     "osRevision": "cacef5a60ecea38914084dce758e61fa4b8dc7f2"
   },
   "task": {
-    "type": "bugfix",
-    "objective": "Restore public Vercel asset availability; same validated static build on both hosts",
+    "type": "visual-revision",
+    "objective": "Owner-requested wax crayon illustration style and non-overlapping editorial layout",
     "surfaces": [
-      "static assets",
-      "browser QA",
-      "deployment packaging"
+      "SVG illustrations",
+      "layout"
     ],
     "paths": [
       "index.html",
-      "vercel.json",
-      "scripts/build.sh",
-      ".github/workflows/browser-qa.yml",
+      "style.css",
+      "assets/",
       "tests/browser.mjs",
+      ".github/workflows/browser-qa.yml",
       "execution-plan.json",
-      "STORYBOOK_R6_FIX2.md"
+      "STORYBOOK_R7.md"
     ],
     "preserve": [
-      "Existing R6 composition and character artwork",
-      "Photo and credits",
-      "Gallery navigation",
-      "Native scroll and minimal motion"
+      "Pipit",
+      "Photo and CC0 source",
+      "Nara and 3 concept projects",
+      "Native scroll and minimal motion",
+      "Shared Vercel/Pages output builder",
+      "Both gallery links"
     ],
     "acceptance": [
-      "Vercel HTML, CSS, JS and seven SVG paths return 200",
-      "Identical complete public directory on both hosts",
-      "Existing browser QA passes against packaged output"
+      "Crayon-like directional wax grain and rough outlines",
+      "One work per row",
+      "No overlapping portrait decorations",
+      "Mobile no overflow",
+      "Seven SVGs parse and decode",
+      "Production assets HTTP 200"
     ]
   },
   "visual": {
@@ -57,10 +61,12 @@
   },
   "qa": {
     "commit": "",
-    "environment": "Vercel production HTTP probes and GitHub Actions baseline",
+    "environment": "Static source scan; baseline browser passed; new render review pending",
     "checks": [],
     "limitations": [
-      "New production/browser verification pending; no direct physical device test"
+      "OS validator not executed in current host",
+      "No manual screenshot review",
+      "Browser CI pending"
     ]
   },
   "engineering": {
@@ -76,15 +82,15 @@
       }
     ],
     "rollback": {
-      "sourceCommit": "a8191b54eca8c3176210ae4b42cae9f96202d034",
+      "sourceCommit": "8b98d521df47fe5ecfd4c983c97127dfc91df62e",
       "procedure": "Revert fix commit if necessary; baseline has invalid SVG, so fix forward preferred",
       "trigger": "Regression or user rejection",
       "dataRecovery": "None; static site"
     },
     "regression": {
       "mode": "existing-regression",
-      "reason": "Prior browser and Pages QA passed; direct Vercel HTTP fetch confirmed seven production SVG URLs 404. Build shared output explicitly and test packaged artifact.",
-      "evidence": "STORYBOOK_R6_FIX2.md"
+      "reason": "Existing browser decode tests retained; add layout assertions and XML source duplicate scan",
+      "evidence": "tests/browser.mjs"
     },
     "commands": [],
     "security": {

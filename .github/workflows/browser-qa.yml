@@ -50,7 +50,7 @@ jobs:
         run: |
           sh scripts/build.sh
           python3 tests/assets.py public
-          grep -q 'data-release="storybook-rebuilt-r6-fix2-20261208"' public/index.html
+          grep -q 'data-release="storybook-crayon-r7-20261208"' public/index.html
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
@@ -62,7 +62,7 @@ jobs:
           PAGE_URL: ${{ steps.deployment.outputs.page_url }}
         run: |
           for attempt in 1 2 3 4 5 6; do
-            if curl --fail --silent --show-error --location --max-time 20 --header 'Cache-Control: no-cache' "${PAGE_URL}?release=storybook-rebuilt-r6-fix2-20261208&attempt=${attempt}" | grep -q 'data-release="storybook-rebuilt-r6-fix2-20261208"'; then
+            if curl --fail --silent --show-error --location --max-time 20 --header 'Cache-Control: no-cache' "${PAGE_URL}?release=storybook-crayon-r7-20261208&attempt=${attempt}" | grep -q 'data-release="storybook-crayon-r7-20261208"'; then
               echo 'Verified: public website contains current release'
               exit 0
             fi

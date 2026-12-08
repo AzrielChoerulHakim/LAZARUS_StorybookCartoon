@@ -9,9 +9,13 @@ try {
       const page=await browser.newPage({viewport:{width,height},reducedMotion:motion});
       const errors=[];page.on('pageerror',e=>errors.push(e.message));
       await page.goto('http://127.0.0.1:8000/',{waitUntil:'domcontentloaded'});
-      assert.equal(await page.locator('html').getAttribute('data-release'),'storybook-rebuilt-r6-fix2-20261208');
+      assert.equal(await page.locator('html').getAttribute('data-release'),'storybook-crayon-r7-20261208');
       assert.equal(await page.locator('header .gallery').getAttribute('href'),'https://lazarusdev.vercel.app/#desain');
       assert.equal(await page.locator('.project').count(),3);
+      assert.equal(await page.locator('.portrait-pipit').count(),0);
+      assert.equal(await page.locator('.project-copy').count(),3);
+      const positions=await page.locator('.project').evaluateAll(els=>els.map(e=>{const r=e.getBoundingClientRect();return {top:r.top,bottom:r.bottom}}));
+      for(let i=1;i<positions.length;i++)assert(positions[i].top>=positions[i-1].bottom-1,'project overlap');
       assert.match(await page.locator('.portrait-photo figcaption').innerText(),/bukan Nara/);
       assert.equal(await page.locator('.hero a.button').getAttribute('href'),'#work');
       for (const id of ['home','about','work','process','contact']) {
