@@ -1,3 +1,2 @@
-# Foreshore type revision
-
-IBM Plex Sans 400/500/600/700; IBM Plex Mono 400/500 reserved for observation labels and numbers. OFL source https://github.com/IBM/plex ; Google Fonts display=swap, Arial/Consolas fallbacks. Heading max 6.3rem desktop / 4.8rem mobile; body 16px line height 1.65. Three specimen variants require renewed render; prior specimens historical. NOT YET VERIFIED.
+# R6 typography
+Same copy: “Hal-hal kecil, dibuat dengan hati.” Three grammars in type-specimens.html: literary serif, compact poster, neutral sans. Literary serif selected for calm reading cadence; compact poster rejected as too emphatic, all-sans rejected as lacking illustrated-book voice. Georgia/Times New Roman system serif for headings, Arial/Helvetica system sans for text and controls, no distributed font binaries. Body 16–17px, 1.65 leading, ~49ch reading measure, responsive clamp titles. No verified rendered 200% zoom or visual QA yet.

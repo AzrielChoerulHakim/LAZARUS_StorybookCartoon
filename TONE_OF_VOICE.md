@@ -1,3 +1,1 @@
-# Foreshore voice
-
-id-ID, professional-conversational technical folio, editorial-draft, not a real client. Explain observations, missing samples and UI consequences. Avoid slogans and navigation advice. Samples: Membaca laut, membaca data. / Rekaman terputus. / Lihat instrumen demonstrasi.
+Indonesian first person for a clearly fictional portfolio. Warm, concrete, professional; no unverified credentials or client outcomes. Pipit is a visual companion, not the professional subject. Photo attribution is explicit.

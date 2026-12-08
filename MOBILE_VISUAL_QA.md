@@ -1,2 +1,1 @@
-# MOBILE VISUAL QA
-At <=960px or height <650px, no sticky visual. Inline figure after each study. Profile text before portrait, work metadata before cover, method steps in reading order, radio group before result, feedback stacked, footer normal flow. Risk: very narrow type, long nav, cropped photo, radio labels, diagram captions. Inspect all six sections at 320 and 390. Test 640, 768, 1024, 1440 and short landscape, reduced motion, no JS, scroll reversal, keyboard and zoom. Status: not yet visually inspected.
+R6 mobile plan: header wraps; reading order home, about, work, process, contact. Landscape crop keeps Pipit centered; photo and copy separate; projects stack. No sticky overlays. 320/390 and landscape CI screenshots required; actual visual review pending.

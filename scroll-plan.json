@@ -5,74 +5,28 @@
     "audience": "Portfolio visitors",
     "readerJobs": [
       "explore-portfolio",
-      "understand-process",
       "scan-chapters"
     ],
-    "constraints": "Native scroll; static no-JS and reduced motion; bounded replay; fixed outer illustration geometry",
+    "constraints": "Native scrolling, no sticky or scrub",
     "baseline": "semantic-document"
   },
   "evidence": [
     {
-      "id": "S1",
-      "claim": "R4 presents five original fictional designer scenes and three concept works; user explicitly requests stronger animation.",
-      "source": "R4 76722f0f7686a3a398ee718977d01acc319a9a17; user revision request",
+      "id": "R6",
+      "claim": "User explicitly prefers fewer animations and a character-led visual identity.",
+      "source": "User brief",
       "status": "verified",
       "tags": [
-        "verified-sections",
-        "verified-process"
+        "verified-sections"
       ]
     }
   ],
-  "selections": [
-    {
-      "systemId": "sticky-evidence-exchange",
-      "why": "Keep the studio illustration visible while the corresponding portfolio chapter is read.",
-      "readerBenefit": "See the character act out the current chapter and reverse the action when returning.",
-      "implementation": "Existing CSS sticky stage, normalized chapter progress, original bounded articulated poses and optional replay through one RAF coordinator.",
-      "stateSource": "Native chapter geometry and active section; optional explicit three-second replay.",
-      "sourceBasis": "authorized-implementation-inspected",
-      "sourceDescription": "R4 actual index.html and Lazarus Scroll Choreography notes, independent authoring.",
-      "evidenceIds": [
-        "S1"
-      ],
-      "nonTransferable": [
-        "Halfmile visual identity",
-        "third-party animation code"
-      ],
-      "rejectionConsidered": "No scroll trapping or infinite idle motion.",
-      "fallback": {
-        "noJs": "Full inline static scenes and content.",
-        "reducedMotion": "Static inline scenes; no replay.",
-        "mobile": "Inline scroll-linked scenes with native scrolling."
-      }
-    },
-    {
-      "systemId": "chapter-index-sync",
-      "why": "Orient visitors and permit direct section jumps.",
-      "readerBenefit": "Find current chapter or jump straight to work.",
-      "implementation": "Native anchors, aria-current from section positions in the same RAF.",
-      "stateSource": "Ordered section top geometry.",
-      "sourceBasis": "authorized-implementation-inspected",
-      "sourceDescription": "R4 existing navigation implementation.",
-      "evidenceIds": [
-        "S1"
-      ],
-      "nonTransferable": [
-        "Third-party navigation visuals"
-      ],
-      "rejectionConsidered": "No mandatory snap navigation.",
-      "fallback": {
-        "noJs": "Native anchor links.",
-        "reducedMotion": "Instant anchors.",
-        "mobile": "Inline index without sticky obstruction."
-      }
-    }
-  ],
-  "noScrollReason": "",
+  "selections": [],
+  "noScrollReason": "Portfolio is short and sections are directly navigable. No scroll-linked effect needed.",
   "rejected": [],
   "qa": {
     "reviewedCommit": "",
-    "environment": "Browser CI pending; no rendered evidence yet",
+    "environment": "Not yet browser-reviewed",
     "checks": []
   }
 }

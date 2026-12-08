@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "project": {
+    "name": "Storybook Kartun",
+    "audience": "Portfolio visitors",
+    "goal": "Understand Nara's example work",
+    "readerJobs": [
+      "explore-portfolio"
+    ],
+    "constraints": "No copied brand assets or interaction code"
+  },
+  "evidence": [
+    {
+      "id": "R6",
+      "claim": "User prefers character and illustrated art over complex motion.",
+      "source": "User brief",
+      "status": "verified",
+      "tags": [
+        "verified-sections"
+      ]
+    }
+  ],
+  "selections": [],
+  "noMechanismReason": "Reference is art direction, not an interaction mechanism. Native document flow and a finite decorative blink suffice.",
+  "rejectedAlternatives": [],
+  "qa": {
+    "reviewedCommit": "",
+    "environment": "Not yet browser-reviewed",
+    "checks": []
+  }
+}

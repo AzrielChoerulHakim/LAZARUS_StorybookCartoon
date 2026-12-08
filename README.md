@@ -1,5 +1,3 @@
-# Storybook Kartun — personal portfolio demo
+# Storybook Kartun
 
-Nara is a fictional visual designer; all three works are original example concepts. Open index.html. No runtime dependencies. Gallery return remains https://lazarusdev.vercel.app/#desain. See STORYBOOK_R2.md for decisions, scope and release blockers.
-
-Browser QA: install Playwright and Chromium, start python3 -m http.server 8000, then node tests/browser.mjs. GitHub Actions runs browser QA before Pages publication.
+R6: original character-led portfolio demo. Serve the root using `python3 -m http.server 8000`. Runtime: index.html, style.css, app.js, assets/. Browser tests: `npm install --no-save playwright`, `npx playwright install chromium`, `node tests/browser.mjs`. See STORYBOOK_R6.md for reference, provenance and limitations. Earlier revisions live in Git history.

@@ -1,1 +1,15 @@
-(()=>{'use strict';const root=document.documentElement,story=document.querySelector('.story'),steps=[...document.querySelectorAll('[data-step]')],scenes=[...document.querySelectorAll('[data-scene]')],mq=matchMedia('(min-width:961px) and (min-height:650px) and (prefers-reduced-motion:no-preference)');let active=-1,frame=0;const names=['Observation','Interpretation','Decision'];function update(){frame=0;root.classList.toggle('enhanced',mq.matches);if(!mq.matches)return;const target=innerHeight*.5;let next=0,best=Infinity;steps.forEach((el,i)=>{const r=el.getBoundingClientRect(),dist=Math.abs(r.top+r.height/2-target);if(dist<best){best=dist;next=i}});if(next===active)return;active=next;scenes.forEach((s,i)=>s.classList.toggle('active',i===active));document.querySelector('#scene-name').textContent=names[active];document.querySelector('#scene-number').textContent=(active+1)+' / 3';story.style.setProperty('--progress',((active+1)/3*100)+'%')}function schedule(){if(!frame)frame=requestAnimationFrame(update)}addEventListener('scroll',schedule,{passive:true});addEventListener('resize',schedule,{passive:true});mq.addEventListener?.('change',schedule);update();const states={clear:['Clear.','The sample checks agree. Record the recommendation for operator review.','Required inputs present','Record for review'],caution:['Caution.','The traffic observation is missing. The evidence does not yet justify a recommendation.','Traffic input unavailable','Request another observation'],blocked:['Blocked.','A sample operating constraint is breached. Record the refusal and the reason.','Constraint violation','Review the constraint']};document.querySelectorAll('input[name=condition]').forEach(input=>input.addEventListener('change',()=>{const s=states[input.value];document.querySelector('#result').dataset.state=input.value;['verdict','reason','evidence','next'].forEach((id,i)=>document.getElementById(id).textContent=s[i])}));const img=document.querySelector('.portrait img');function failed(){img.hidden=true;img.style.display='none'}img.addEventListener('error',failed);if(img.complete&&!img.naturalWidth)failed();})();
+// Only progressive enhancement: remote photograph fallback.
+const photo = document.querySelector('#portrait');
+if (photo) {
+  function handlePhotoError() {
+    if (photo.dataset.retried !== 'true') {
+      photo.dataset.retried = 'true';
+      photo.src = photo.dataset.original;
+    } else {
+      photo.hidden = true;
+      document.querySelector('.photo-error').hidden = false;
+    }
+  }
+  photo.addEventListener('error', handlePhotoError);
+  if (photo.complete && !photo.naturalWidth && photo.currentSrc) handlePhotoError();
+}

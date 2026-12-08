@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><pattern id="paper" width="17" height="13" patternUnits="userSpaceOnUse"><path d="M2 4h.9m7 5h1m5-7h.7M4 12h.7" stroke="#34443e" stroke-width=".8" stroke-linecap="round" opacity=".17"/></pattern></defs><circle cx="32" cy="32" r="29" fill="#e2b46d"/><g transform="translate(4 4) scale(0.24)" stroke="#34443e" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M43 147Q15 135 6 112Q40 111 59 130L76 153Z" fill="#b94d37" />
+<path d="M45 147C22 124 36 87 62 65C79 52 89 38 116 32C154 23 183 46 188 76C194 114 176 146 155 162C126 185 77 179 45 147Z" fill="#b94d37" />
+<path d="M91 77Q112 50 148 53Q176 55 184 79Q186 117 158 143Q127 167 101 147Q85 130 91 77Z" fill="#e8bd84" stroke-width='1.6'/>
+<path d="M177 73Q203 76 214 91Q198 96 184 93Z" fill="#e2b46d" />
+<path d="M77 70Q104 54 116 33Q96 35 82 43Q59 38 47 44Q66 51 77 70Z" fill="#b94d37" />
+<g class="pipit-eye"><ellipse cx="157" cy="73" rx="3.7" ry="5.5" fill="#34443e" stroke="none"/></g>
+<path d="M169 100q7 3 12-2" fill="none" stroke="#34443e" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+<path d="M111 127Q140 126 171 113L175 130Q141 148 109 143Z" fill="#536e8b" />
+<path d="M114 138Q94 147 76 166L92 174L117 148Z" fill="#536e8b" />
+<path d="M116 143Q108 159 111 176L128 173L130 146Z" fill="#536e8b" />
+<g class="pipit-wing"><path d="M75 93Q88 80 115 100Q130 113 126 133Q103 151 78 132Q65 115 75 93Z" fill="#c86d47" /><path d="M87 111q13 18 30 17M83 120q9 12 19 16" fill="none" stroke="#34443e" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></g>
+<path d="M95 173l-5 24m42-23 4 23M90 197l-13 3m13-3 8 6m38-6 12 2m-12-2-8 5" fill="none" stroke="#34443e" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+<g transform="translate(127 125) rotate(-19)"><path d="M0 0H11V63L5.5 75L0 63Z" fill="#e2b46d" /><path d="M0 63H11L5.5 75Z" fill="#faf3e4" /><path d="M3 70L8 70L5.5 75Z" fill="#34443e" stroke='none'/><path d="M5.5 2V61" fill="none" stroke="#34443e" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2"/></g>
+</g></svg>

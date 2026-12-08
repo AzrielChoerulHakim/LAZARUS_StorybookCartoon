@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "orchestrationVersion": 1,
+  "project": {
+    "repository": "AzrielChoerulHakim/LAZARUS_StorybookCartoon",
+    "baseCommit": "833a359581107b5876933b1025009a392de97675",
+    "osRevision": "cacef5a60ecea38914084dce758e61fa4b8dc7f2"
+  },
+  "task": {
+    "type": "visual-revision",
+    "objective": "Owner-authorized clean rebuild of existing Storybook Cartoon direction",
+    "surfaces": [
+      "UI",
+      "copy",
+      "illustration",
+      "motion"
+    ],
+    "paths": [
+      "index.html",
+      "style.css",
+      "app.js",
+      "assets/",
+      "tests/",
+      "README.md",
+      ".github/workflows/browser-qa.yml",
+      "STORYBOOK_R6.md",
+      "DESIGN_DECISIONS.md",
+      "TYPE_SPEC.md",
+      "TONE_OF_VOICE.md",
+      "MOBILE_VISUAL_QA.md",
+      "type-specimens.html",
+      "scroll-plan.json",
+      "reference-engineering-plan.json",
+      "execution-plan.json"
+    ],
+    "preserve": [
+      "Fictional Nara",
+      "Licensed reference photo",
+      "Three concepts",
+      "Gallery and official CTA"
+    ],
+    "acceptance": [
+      "Clear editorial hierarchy",
+      "Recurring original Pipit",
+      "Native scroll",
+      "Reduced motion",
+      "No layered legacy code",
+      "Browser regressions"
+    ]
+  },
+  "visual": {
+    "directionId": "foreshore",
+    "existingIdentity": "Owner-renamed Storybook Cartoon, formerly Foreshore; catalogue not updated under this scope",
+    "priorDirectionId": "foreshore",
+    "rationale": "Keep owner-approved Storybook project identity; no claim it is a new locked catalogue family",
+    "changeAuthorization": "User explicitly requests reconstruction from zero",
+    "designContract": "",
+    "conceptMap": []
+  },
+  "skills": [
+    {
+      "role": "implementation",
+      "provider": "GitHub connector",
+      "basis": "Actual repository fetched; direct main authorized"
+    }
+  ],
+  "delivery": {
+    "mode": "direct-main",
+    "authorization": "User prior direct main instruction retained for same repo"
+  },
+  "qa": {
+    "commit": "",
+    "environment": "GitHub connector source checks only",
+    "checks": [],
+    "limitations": [
+      "No local checkout",
+      "No rendered evidence",
+      "No execution gate run",
+      "Browser CI pending"
+    ]
+  },
+  "engineering": {
+    "version": 1,
+    "risks": [
+      {
+        "risk": "Remote photo unavailable",
+        "mitigation": "Original URL fallback and visible source link"
+      },
+      {
+        "risk": "Untested browser layout",
+        "mitigation": "Existing gated browser workflow"
+      }
+    ],
+    "rollback": {
+      "sourceCommit": "833a359581107b5876933b1025009a392de97675",
+      "procedure": "Revert R6 commit on main",
+      "trigger": "Regression or user rejection",
+      "dataRecovery": "None; static site"
+    },
+    "regression": {
+      "mode": "existing-regression",
+      "reason": "Rebuild suite for actual R6 sections; not executed in connector",
+      "evidence": "tests/browser.mjs"
+    },
+    "commands": [],
+    "security": {
+      "notes": "Static content only, no secrets or forms; external image with no-referrer",
+      "evidence": "index.html"
+    },
+    "deployment": null
+  }
+}

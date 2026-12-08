@@ -1,26 +1,7 @@
-# DESIGN DECISIONS
-## A / Field notebook
-Profile → Selected work → Three evidence studies → Feedback samples → Colophon. Serif thesis, sans prose, aligned evidence labels. Stock portrait separate from original contour diagrams. Sticky evidence exchange, inline interactive specimen. Tradeoff: Best balances personality and concrete design work; long desktop narrative.
-
-## B / Artifact archive
-Work index → Case files → Profile → Feedback. Dense catalog index and compact sans folios. Thumbnails and document excerpts. Filter and open case files. Tradeoff: Efficient scan but weak personal introduction.
-
-## C / Personal letter
-Letter → Portrait → Approach → Case study → Feedback. Continuous serif reading with marginal captions. Single portrait and in-flow figures. Native linear scroll. Tradeoff: Warm but less opportunity for interactive craft.
-
-## D / Decision terminal
-Interactive verdict → Logic → Profile → Feedback. Monospace records and concise headings. Working sample decision display. Direct selection before reading. Tradeoff: Technical audience first; too close to the previous dashboard.
-
-## E / Exhibition walk
-Visual artifacts → Annotations → Profile → Feedback. Large captions and horizontal labels. Panoramic original diagrams. Native sideways gallery. Tradeoff: Good for comparison but horizontal interaction raises mobile friction.
-
-## F / Interview
-Profile Q&A → Method → Work → Feedback. Question/answer hierarchy with readable measure. Portrait and supporting figure. Expandable interview answers. Tradeoff: Risks fabricated personal claims and hides content.
-
-## G / Protocol folio
-Specification → Bit layout → Case interpretation → Profile → Feedback. Tabular numerals and technical report hierarchy. Technical schema. Jump links and copy action. Tradeoff: Evidence precise but too specialized for general portfolio viewers.
-
-Selected A. Halfmile supplies the principle of scroll-synchronized narrative, not visual assets or copied code. One sticky evidence exchange only.
-
-## Chromatic direction — Cobalt Current
-The owner explicitly rejects cream/beige/off-white as a recurring studio default. Saturated cobalt (#2346BF) for the personal introduction and feedback, cool blue (#DDE8FF) for reading, midnight navy (#101D3D) for marine evidence, and chartreuse (#D6F970) for decision emphasis. This is a Foreshore-specific choice, not a new studio-wide palette. Preserve the existing narrative, copy, responsive layout and interaction. All SVG contour fills and annotations are recolored coherently. Final rendered color review remains required.
+# Storybook Kartun R6 — Pipit's world
+Base 833a359581107b5876933b1025009a392de97675. Design OS cacef5a60ecea38914084dce758e61fa4b8dc7f2. Direct main authorized for this repo only. User explicitly asks a complete rewrite of the existing Storybook direction, citing DataHaven and preferring character over effects.
+Reference: https://datahaven.xyz/ currently displays shutdown letter; historical illustration and art-direction evidence inspected via https://www.fredandco.studio/work/datahaven and https://www.danakingery.com/datahaven plus indexed visual samples. Transfer only character continuity, open illustrations, restful pacing, and type hierarchy. No DataHaven artwork, code, branding, moose or layout copied.
+Identity: fictional visual designer Nara, accompanied by original pencil-carrying bird Pipit. Three fictional projects remain. Photo retained as separate credited reference, never attributed to Nara; source https://commons.wikimedia.org/wiki/File:Woman_in_Eyeglasses_(7).jpg, CC0 copyright dedication, personality rights warning, no model release verified. External image requires network; fallback is explicit.
+Three palettes considered: saturated cobalt comic (rejected as previous direction), forest green/cream (rejected as too close to reference), lavender sky / coastal sage / rust / ochre (selected for paper illustration and Indonesian landscape). Original SVG artwork uses organic silhouettes, thin line, static paper texture. Typography: Georgia and Arial, system fonts only; no redistributed font files. Alternatives: all sans, condensed poster, literary serif; selected literary serif for human pace and accessible body sans. Same copy test specimens in type-specimens.html.
+Architecture: replace index.html, style.css, app.js; independent assets directory; delete obsolete pose runtime test. No sticky stage, scrub, replay, progress bars or duplicated scenes. Native anchors and details, one finite hero SVG gesture and blink, respects reduced motion. JS only handles photo failure. No runtime dependency or third-party animation framework. Mobile crops only landscape edges, keeping center bird; content separate from art. Gallery return and commercial CTA unchanged.
+R5 Actions run 47997971817 failed; exact failure not diagnosed in this reconstruction. R6 replaces tests and maintains deployment gate; real browser review and complete Design OS validators not run in current host. Source commit is not a release-ready claim. No OS catalogue or Lazarus Dev main change. Rollback via git revert; no data migration.
