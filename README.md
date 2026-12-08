@@ -1,5 +1,5 @@
-# Storybook Kartun — Lazarus Dev
+# Storybook Kartun — personal portfolio demo
 
-An original fictional illustrated story: Milo dan bulan yang hilang. Open index.html; no runtime dependencies. Existing Foreshore gallery URL is retained. See STORYBOOK_R1.md for scope, design decisions and verification limits.
+Nara is a fictional visual designer; all three works are original example concepts. Open index.html. No runtime dependencies. Gallery return remains https://lazarusdev.vercel.app/#desain. See STORYBOOK_R2.md for decisions, scope and release blockers.
 
-Browser QA: npm install --no-save playwright; npx playwright install chromium; python3 -m http.server 8000; node tests/browser.mjs (in another terminal).
+Browser QA: install Playwright and Chromium, start python3 -m http.server 8000, then node tests/browser.mjs. GitHub Actions runs browser QA before Pages publication.
