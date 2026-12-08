@@ -9,12 +9,15 @@ try {
    const p=await browser.newPage({viewport:{width,height},reducedMotion:motion});
    const errors=[];p.on('pageerror',e=>errors.push(e.message));
    await p.goto('http://127.0.0.1:8000/',{waitUntil:'domcontentloaded'});
-   assert.equal(await p.locator('html').getAttribute('data-release'),'storybook-portfolio-r3-20261208');
+   assert.equal(await p.locator('html').getAttribute('data-release'),'storybook-portfolio-r4-20261208');
    assert.match(await p.locator('h1').innerText(),/Nara/);
    assert.equal(await p.locator('header .gallery').getAttribute('href'),'https://lazarusdev.vercel.app/#desain');
    assert.equal(await p.locator('.portrait-photo img').count(),1);
    assert.equal(await p.locator('.portrait-photo a.source').getAttribute('href'),'https://commons.wikimedia.org/wiki/File:Woman_in_Eyeglasses_(7).jpg');
    assert.match(await p.locator('.portrait-photo figcaption').innerText(),/bukan Nara/);
+   assert.deepEqual(await p.locator('.cover-art [data-pose], .chapter [data-pose], #contact [data-pose]').evaluateAll(els=>els.map(e=>e.dataset.pose)),['stride','pin','draw','present','wave']);
+   for(const pose of ['stride','pin','draw','present','wave'])assert(await p.locator('[data-pose="'+pose+'"] .actor-head').count()>0);
+   if(motion==='reduce')assert.equal(await p.locator('.cover-art .actor-head').evaluate(e=>getComputedStyle(e).animationName),'none');
    await p.locator('#cover .start').click();await p.waitForFunction(()=>location.hash==='#about');
    for(const id of ['cover','about','process','work-intro','work','contact']) {
     await p.locator('#'+id).scrollIntoViewIfNeeded();
@@ -35,8 +38,10 @@ try {
    if(width===1440&&motion==='no-preference'){
     await p.locator('#process').scrollIntoViewIfNeeded();
     await p.waitForFunction(()=>document.querySelector('.stage').dataset.scene==='1');
+    assert.equal(await p.locator('.stage-art > svg.active [data-pose]').getAttribute('data-pose'),'draw');
     await p.locator('#about').scrollIntoViewIfNeeded();
     await p.waitForFunction(()=>document.querySelector('.stage').dataset.scene==='0');
+    assert.equal(await p.locator('.stage-art > svg.active [data-pose]').getAttribute('data-pose'),'pin');
    }
    await p.screenshot({path:'proof/full-'+width+'x'+height+'-'+motion+'.png',fullPage:true});await p.close();
   }
