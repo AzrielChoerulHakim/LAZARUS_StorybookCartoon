@@ -1,24 +1,23 @@
 {
   "schemaVersion": 1,
   "project": {
-    "name": "Foreshore",
+    "name": "Storybook Kartun",
     "audience": "Portfolio visitors",
     "readerJobs": [
-      "read-evidence",
+      "explore-portfolio",
       "understand-process",
-      "explore-portfolio"
+      "scan-chapters"
     ],
-    "constraints": "No scroll interception; only desktop large viewport sticky; no fabricated measurements",
+    "constraints": "Native scroll; static no-JS and reduced motion; bounded replay; fixed outer illustration geometry",
     "baseline": "semantic-document"
   },
   "evidence": [
     {
-      "id": "F2",
-      "claim": "The prior Foreshore concept explores marine observations, three illustrative verdicts and a 256-bit proposed frame.",
-      "source": "Previous main index.html; supplied Foreshore concept",
+      "id": "S1",
+      "claim": "R4 presents five original fictional designer scenes and three concept works; user explicitly requests stronger animation.",
+      "source": "R4 76722f0f7686a3a398ee718977d01acc319a9a17; user revision request",
       "status": "verified",
       "tags": [
-        "verified-evidence",
         "verified-sections",
         "verified-process"
       ]
@@ -27,39 +26,53 @@
   "selections": [
     {
       "systemId": "sticky-evidence-exchange",
-      "why": "Three design artifacts show how an observation becomes a decision.",
-      "readerBenefit": "Keeps a common visual context while comparing stages.",
-      "implementation": "CSS sticky visual, one requestAnimationFrame scheduled native scroll state; inline duplicates for fallback.",
-      "stateSource": "Ordered data-step articles and their viewport centers.",
+      "why": "Keep the studio illustration visible while the corresponding portfolio chapter is read.",
+      "readerBenefit": "See the character act out the current chapter and reverse the action when returning.",
+      "implementation": "Existing CSS sticky stage, normalized chapter progress, original bounded articulated poses and optional replay through one RAF coordinator.",
+      "stateSource": "Native chapter geometry and active section; optional explicit three-second replay.",
       "sourceBasis": "authorized-implementation-inspected",
-      "sourceDescription": "User-supplied halfmile-landing.html; progress and sticky section code inspected, original implementation here.",
+      "sourceDescription": "R4 actual index.html and Lazarus Scroll Choreography notes, independent authoring.",
       "evidenceIds": [
-        "F2"
+        "S1"
       ],
       "nonTransferable": [
-        "Halfmile typography",
-        "red and cream poster composition",
-        "courier route",
-        "exact animation code"
+        "Halfmile visual identity",
+        "third-party animation code"
       ],
-      "rejectionConsidered": "No continuous numeric interpolation: illustrative source has no validated measurements.",
+      "rejectionConsidered": "No scroll trapping or infinite idle motion.",
       "fallback": {
-        "noJs": "Inline complete figures and prose.",
-        "reducedMotion": "Inline complete figures and prose.",
-        "mobile": "Inline complete figures; no pin."
+        "noJs": "Full inline static scenes and content.",
+        "reducedMotion": "Static inline scenes; no replay.",
+        "mobile": "Inline scroll-linked scenes with native scrolling."
+      }
+    },
+    {
+      "systemId": "chapter-index-sync",
+      "why": "Orient visitors and permit direct section jumps.",
+      "readerBenefit": "Find current chapter or jump straight to work.",
+      "implementation": "Native anchors, aria-current from section positions in the same RAF.",
+      "stateSource": "Ordered section top geometry.",
+      "sourceBasis": "authorized-implementation-inspected",
+      "sourceDescription": "R4 existing navigation implementation.",
+      "evidenceIds": [
+        "S1"
+      ],
+      "nonTransferable": [
+        "Third-party navigation visuals"
+      ],
+      "rejectionConsidered": "No mandatory snap navigation.",
+      "fallback": {
+        "noJs": "Native anchor links.",
+        "reducedMotion": "Instant anchors.",
+        "mobile": "Inline index without sticky obstruction."
       }
     }
   ],
   "noScrollReason": "",
-  "rejected": [
-    {
-      "systemId": "data-linked-scrollytelling",
-      "reason": "No actual measured data; invented animated values would mislead."
-    }
-  ],
+  "rejected": [],
   "qa": {
     "reviewedCommit": "",
-    "environment": "Not yet tested",
+    "environment": "Browser CI pending; no rendered evidence yet",
     "checks": []
   }
 }
