@@ -12,7 +12,7 @@ try {
    assert.equal(await p.locator('html').getAttribute('data-release'),'storybook-portfolio-r2-20261208');
    assert.match(await p.locator('h1').innerText(),/Nara/);
    assert.equal(await p.locator('header .gallery').getAttribute('href'),'https://lazarusdev.vercel.app/#desain');
-   await p.locator('.start').click();await p.waitForFunction(()=>location.hash==='#about');
+   await p.locator('#cover .start').click();await p.waitForFunction(()=>location.hash==='#about');
    for(const id of ['cover','about','process','work','contact']) {
     await p.locator('#'+id).scrollIntoViewIfNeeded();
     assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'overflow '+width+' '+id);
