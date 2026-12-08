@@ -10,7 +10,7 @@ try {
    const errors=[];p.on('pageerror',e=>errors.push(e.message));
    await p.goto('http://127.0.0.1:8000/',{waitUntil:'domcontentloaded'});
    assert.equal(await p.locator('html').getAttribute('data-release'),'storybook-kartun-r1-20261208');
-   assert.equal(await p.locator('h1').innerText(),'Storybook Kartun');
+   assert.equal((await p.locator('h1').innerText()).replace(/\s+/g,' ').trim(),'Storybook Kartun');
    assert.equal(await p.locator('main .chapter').count(),4);
    assert.equal(await p.locator('header a.gallery').getAttribute('href'),'https://lazarusdev.vercel.app/#desain');
    for(const id of ['cover','one','two','three','four','end']) {
