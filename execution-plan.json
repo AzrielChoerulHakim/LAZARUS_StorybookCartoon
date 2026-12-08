@@ -3,40 +3,43 @@
   "orchestrationVersion": 1,
   "project": {
     "repository": "AzrielChoerulHakim/LAZARUS_StorybookCartoon",
-    "baseCommit": "8b98d521df47fe5ecfd4c983c97127dfc91df62e",
+    "baseCommit": "4d4166fc8f53bfe5529e7665c37d6b541a3c2689",
     "osRevision": "cacef5a60ecea38914084dce758e61fa4b8dc7f2"
   },
   "task": {
     "type": "visual-revision",
-    "objective": "Owner-requested wax crayon illustration style and non-overlapping editorial layout",
+    "objective": "Make crayon a continuous site environment, not framed illustration plates",
     "surfaces": [
-      "SVG illustrations",
-      "layout"
+      "layout",
+      "illustration",
+      "static assets"
     ],
     "paths": [
       "index.html",
       "style.css",
       "assets/",
-      "tests/browser.mjs",
+      "tests/",
+      "scripts/build.sh",
       ".github/workflows/browser-qa.yml",
       "execution-plan.json",
-      "STORYBOOK_R7.md"
+      "STORYBOOK_R8.md"
     ],
     "preserve": [
-      "Pipit",
-      "Photo and CC0 source",
-      "Nara and 3 concept projects",
-      "Native scroll and minimal motion",
-      "Shared Vercel/Pages output builder",
-      "Both gallery links"
+      "Pipit and Nara",
+      "licensed reference photo and credit",
+      "three projects",
+      "native scroll",
+      "existing finite hero motion",
+      "shared static build and gallery links"
     ],
     "acceptance": [
-      "Crayon-like directional wax grain and rough outlines",
-      "One work per row",
-      "No overlapping portrait decorations",
-      "Mobile no overflow",
-      "Seven SVGs parse and decode",
-      "Production assets HTTP 200"
+      "full-width transparent landscape",
+      "continuous paper texture",
+      "open studio and closing scene",
+      "unboxed project mockups",
+      "margin decoration outside content",
+      "mobile without overlap",
+      "all nine SVGs decode and production routes serve"
     ]
   },
   "visual": {
@@ -61,12 +64,11 @@
   },
   "qa": {
     "commit": "",
-    "environment": "Static source scan; baseline browser passed; new render review pending",
+    "environment": "Source checks; R7 CI success; R8 CI pending",
     "checks": [],
     "limitations": [
-      "OS validator not executed in current host",
-      "No manual screenshot review",
-      "Browser CI pending"
+      "No screenshot review in host",
+      "Formal OS gate not run"
     ]
   },
   "engineering": {
@@ -82,14 +84,14 @@
       }
     ],
     "rollback": {
-      "sourceCommit": "8b98d521df47fe5ecfd4c983c97127dfc91df62e",
+      "sourceCommit": "4d4166fc8f53bfe5529e7665c37d6b541a3c2689",
       "procedure": "Revert fix commit if necessary; baseline has invalid SVG, so fix forward preferred",
       "trigger": "Regression or user rejection",
       "dataRecovery": "None; static site"
     },
     "regression": {
       "mode": "existing-regression",
-      "reason": "Existing browser decode tests retained; add layout assertions and XML source duplicate scan",
+      "reason": "Keep R7 browser and XML tests; assert full-width landscape, isolated margin art and new asset decode",
       "evidence": "tests/browser.mjs"
     },
     "commands": [],

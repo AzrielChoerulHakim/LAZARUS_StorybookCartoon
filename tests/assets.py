@@ -7,7 +7,7 @@ import sys
 
 root = Path(sys.argv[1] if len(sys.argv)>1 else ".")
 assets = sorted((root / "assets").glob("*.svg"))
-assert len(assets) == 7, f"Expected 7 illustrations; found {len(assets)}"
+assert len(assets) == 9, f"Expected 9 illustrations; found {len(assets)}"
 for asset in assets:
     try:
         tree = ET.parse(asset)
