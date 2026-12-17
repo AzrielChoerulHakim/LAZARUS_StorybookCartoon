@@ -3,102 +3,227 @@
   "orchestrationVersion": 1,
   "project": {
     "repository": "AzrielChoerulHakim/LAZARUS_StorybookCartoon",
-    "baseCommit": "4d4166fc8f53bfe5529e7665c37d6b541a3c2689",
-    "osRevision": "cacef5a60ecea38914084dce758e61fa4b8dc7f2"
+    "baseCommit": "85cba80cd9d08c47c83885749da9e2aa576dedab",
+    "osRevision": "f6770271a1a1a0fe3f0209a8faada238331d3a3e"
   },
   "task": {
     "type": "visual-revision",
-    "objective": "Make crayon a continuous site environment, not framed illustration plates",
+    "objective": "Bring the crayon landscape and recurring Pipit into the first reading moment; preserve paper, illustrations and story.",
     "surfaces": [
-      "layout",
-      "illustration",
-      "static assets"
+      "ui"
     ],
     "paths": [
       "index.html",
-      "style.css",
-      "assets/",
-      "tests/",
-      "scripts/build.sh",
-      ".github/workflows/browser-qa.yml",
       "execution-plan.json",
-      "STORYBOOK_R8.md"
+      "qa/",
+      "DESIGN_DECISIONS.md",
+      "TYPE_SPEC.md",
+      "style.css",
+      "execution-plan.previous.json",
+      "scroll-plan.json",
+      "scroll-plan.previous.json",
+      "reference-engineering-plan.json",
+      "reference-engineering-plan.previous.json"
     ],
     "preserve": [
-      "Pipit and Nara",
-      "licensed reference photo and credit",
-      "three projects",
-      "native scroll",
-      "existing finite hero motion",
-      "shared static build and gallery links"
+      "Approved visual identity and current palette",
+      "Original source artwork and attribution",
+      "Existing interaction and reduced-motion behavior",
+      "Existing URLs and content"
     ],
     "acceptance": [
-      "full-width transparent landscape",
-      "continuous paper texture",
-      "open studio and closing scene",
-      "unboxed project mockups",
-      "margin decoration outside content",
-      "mobile without overlap",
-      "all nine SVGs decode and production routes serve"
+      "Specific visual composition improvement",
+      "No horizontal overflow at 320 and 390 CSS px",
+      "Desktop and mobile QA before main"
     ]
   },
   "visual": {
     "directionId": "foreshore",
-    "existingIdentity": "Owner-renamed Storybook Cartoon, formerly Foreshore; catalogue not updated under this scope",
+    "existingIdentity": "Illustrated storybook world / handcrafted crayon narrative",
     "priorDirectionId": "foreshore",
-    "rationale": "Keep owner-approved Storybook project identity; no claim it is a new locked catalogue family",
-    "changeAuthorization": "User explicitly requests reconstruction from zero",
+    "rationale": "Bring the crayon landscape and recurring Pipit into the first reading moment; preserve paper, illustrations and story.",
+    "changeAuthorization": "",
     "designContract": "",
     "conceptMap": []
   },
   "skills": [
     {
-      "role": "implementation",
-      "provider": "GitHub connector",
-      "basis": "Actual repository fetched; direct main authorized"
+      "name": "lazarus-execution",
+      "role": "orchestration",
+      "status": "manual",
+      "reason": "orchestration for scoped visual revision",
+      "basis": "Pinned Design OS master/SOP/AGENTS read.",
+      "actions": [
+        {
+          "kind": "read",
+          "target": "AzrielChoerulHakim/LAZARUS_StorybookCartoon"
+        }
+      ]
+    },
+    {
+      "name": "manual-engineering",
+      "role": "engineering",
+      "status": "manual",
+      "reason": "Bring the crayon landscape and recurring Pipit into the first reading moment; preserve paper, illustrations and story.",
+      "basis": "Actual Git checkout and shell; Chromium local runtime installed.",
+      "actions": [
+        {
+          "kind": "read",
+          "target": "AzrielChoerulHakim/LAZARUS_StorybookCartoon"
+        },
+        {
+          "kind": "local-write",
+          "target": "/workspace/scratch/86082a0b765f/repos/LAZARUS_StorybookCartoon"
+        }
+      ]
+    },
+    {
+      "name": "manual-verification",
+      "role": "verification",
+      "status": "manual",
+      "reason": "verification for scoped visual revision",
+      "basis": "Actual Chromium/Playwright runtime for baseline and checks.",
+      "actions": [
+        {
+          "kind": "read",
+          "target": "AzrielChoerulHakim/LAZARUS_StorybookCartoon"
+        }
+      ]
+    },
+    {
+      "name": "github",
+      "role": "repository",
+      "status": "loaded",
+      "reason": "repository for scoped visual revision",
+      "basis": "GitHub connector repository fetch succeeded; repo write authorized.",
+      "actions": [
+        {
+          "kind": "read",
+          "target": "AzrielChoerulHakim/LAZARUS_StorybookCartoon"
+        },
+        {
+          "kind": "repo-write",
+          "target": "AzrielChoerulHakim/LAZARUS_StorybookCartoon",
+          "authorization": "Owner explicitly requested direct main source commit on 2026-12-17 after being informed of incomplete predeployment QA; not a release-ready certification. Automatic deployment may follow."
+        }
+      ]
+    },
+    {
+      "name": "lazarus-anti-generic",
+      "role": "visual-review",
+      "status": "manual",
+      "reason": "visual-review for scoped visual revision",
+      "basis": "Read current anti-generic skill and audit rubric.",
+      "actions": [
+        {
+          "kind": "read",
+          "target": "AzrielChoerulHakim/LAZARUS_StorybookCartoon"
+        }
+      ]
+    },
+    {
+      "name": "lazarus-mobile-integrity",
+      "role": "mobile",
+      "status": "manual",
+      "reason": "mobile for scoped visual revision",
+      "basis": "Read current mobile integrity skill and QA matrix.",
+      "actions": [
+        {
+          "kind": "read",
+          "target": "AzrielChoerulHakim/LAZARUS_StorybookCartoon"
+        }
+      ]
     }
   ],
   "delivery": {
     "mode": "direct-main",
-    "authorization": "User prior direct main instruction retained for same repo"
+    "authorization": "Owner explicitly requested direct main source commit on 2026-12-17 after being informed of incomplete predeployment QA; not a release-ready certification. Automatic deployment may follow."
   },
   "qa": {
     "commit": "",
-    "environment": "Source checks; R7 CI success; R8 CI pending",
+    "environment": "Local headless Chromium/Playwright; original-URL remote image/font cache; production not verified.",
     "checks": [],
     "limitations": [
-      "No screenshot review in host",
-      "Formal OS gate not run"
+      "Scoped core geometry and interaction passed at 320, 390, 1440 and 844x390; mobile reverse, text resize, spacing and reduced-motion checks passed.",
+      "Formal predeployment gate incomplete; no independent visual verification or full release sign-off.",
+      "User explicitly instructed direct main source commit despite disclosed gaps.",
+      "Existing test timed out in JavaScript-disabled mode."
     ]
   },
   "engineering": {
     "version": 1,
     "risks": [
       {
-        "risk": "Remote photo unavailable",
-        "mitigation": "Original URL fallback and visible source link"
-      },
-      {
-        "risk": "Untested browser layout",
-        "mitigation": "Existing gated browser workflow"
+        "risk": "Narrow columns or type may clip on small screens; existing photography may fail because it is remote.",
+        "mitigation": "Test 320/390 and wide screens, preserve source aspect ratios and fallback, keep interaction script unchanged."
       }
     ],
     "rollback": {
-      "sourceCommit": "4d4166fc8f53bfe5529e7665c37d6b541a3c2689",
-      "procedure": "Revert fix commit if necessary; baseline has invalid SVG, so fix forward preferred",
-      "trigger": "Regression or user rejection",
-      "dataRecovery": "None; static site"
+      "sourceCommit": "85cba80cd9d08c47c83885749da9e2aa576dedab",
+      "procedure": "Revert scoped polish commit (new commit), restore exact baseline source if needed.",
+      "trigger": "Core flow, readability or image composition regression.",
+      "dataRecovery": "No data changes."
     },
     "regression": {
       "mode": "existing-regression",
-      "reason": "Keep R7 browser and XML tests; assert full-width landscape, isolated margin art and new asset decode",
-      "evidence": "tests/browser.mjs"
+      "reason": "Run repository browser tests where present and compare responsive renders.",
+      "evidence": ""
     },
     "commands": [],
     "security": {
-      "notes": "Static content only, no secrets or forms; external image with no-referrer",
-      "evidence": "index.html"
+      "notes": "",
+      "evidence": ""
     },
     "deployment": null
+  },
+  "agency": {
+    "version": 1,
+    "mode": "single-agent",
+    "assignments": [
+      {
+        "role": "orchestration",
+        "agent": "agency-orchestrator",
+        "provider": "lazarus-execution",
+        "worker": "root",
+        "basis": "Pinned Design OS master/SOP/AGENTS read."
+      },
+      {
+        "role": "engineering",
+        "agent": "minimal-change-engineer",
+        "provider": "manual-engineering",
+        "worker": "root",
+        "basis": "Actual Git checkout and shell; Chromium local runtime installed."
+      },
+      {
+        "role": "verification",
+        "agent": "reality-checker",
+        "provider": "manual-verification",
+        "worker": "root",
+        "basis": "Actual Chromium/Playwright runtime for baseline and checks."
+      },
+      {
+        "role": "repository",
+        "agent": "agency-orchestrator",
+        "provider": "github",
+        "worker": "root",
+        "basis": "GitHub connector repository fetch succeeded; repo write authorized."
+      },
+      {
+        "role": "visual-review",
+        "agent": "anti-generic-reviewer",
+        "provider": "lazarus-anti-generic",
+        "worker": "root",
+        "basis": "Read current anti-generic skill and audit rubric."
+      },
+      {
+        "role": "mobile",
+        "agent": "mobile-integrity-auditor",
+        "provider": "lazarus-mobile-integrity",
+        "worker": "root",
+        "basis": "Read current mobile integrity skill and QA matrix."
+      }
+    ],
+    "handoffs": [],
+    "review": null
   }
 }

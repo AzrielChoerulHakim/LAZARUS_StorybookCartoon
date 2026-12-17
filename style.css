@@ -47,3 +47,15 @@ h1{font-size:clamp(3rem,7vw,6.6rem)}h1 em{color:var(--green);font-weight:400}h2{
 @media(max-width:800px){.header{flex-wrap:wrap;gap:8px 16px}.header nav{order:3;width:100%;justify-content:flex-start;gap:22px}.gallery{margin-left:auto}.about-inner,.process-inner,.project{grid-template-columns:1fr;gap:30px}.portrait{max-width:340px}.process figure{max-width:650px}.project figure{max-width:690px}.landscape{height:clamp(255px,49vw,430px)}.landscape img{height:100%;width:100%;object-fit:cover;object-position:50% center}.closing figure{width:100%}}
 @media(max-width:560px){body{font-size:16px}.header{padding-block:12px}.header nav{gap:18px}.header nav a,.gallery{font-size:.82rem}.wordmark{font-size:28px}.wordmark img{width:38px;height:38px}.hero-copy{padding-top:44px}.hero-copy h1{font-size:clamp(2.8rem,12vw,4.1rem)}.hero-copy>p:not(.eyebrow){margin-top:1rem}.about h2,.process h2,.closing h2{font-size:clamp(2.5rem,10.5vw,3.8rem)}.footer{display:grid;gap:.65rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button{transition:none}}
+
+
+/* Portfolio polish: reveal the illustrated world in the opening spread. */
+.hero-copy{padding-top:clamp(30px,4vw,60px);padding-bottom:0}
+.hero-copy h1{font-size:clamp(3rem,6.4vw,6.15rem);letter-spacing:-.045em;text-wrap:balance}
+.hero-copy>p:not(.eyebrow){margin:.95rem auto 1.15rem;line-height:1.55}
+.landscape img{display:block}
+.landscape{margin-top:-6px}
+.project figure img{display:block}
+.project summary:focus-visible{outline:2px solid var(--green);outline-offset:4px}
+@media(min-width:801px){.hero-copy{position:relative;z-index:1}.landscape{margin-top:-22px}.project:nth-child(2) figure{grid-column:2;grid-row:1}.project:nth-child(2)>div{grid-column:1;grid-row:1}.project:nth-child(2){grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}}
+@media(max-width:560px){.hero-copy{padding-top:27px}.hero-copy h1{font-size:clamp(2.45rem,10.6vw,3.65rem)}.hero-copy>p:not(.eyebrow){font-size:1rem;line-height:1.55;margin:.85rem auto 1rem}.landscape{height:clamp(270px,70vw,345px);margin-top:0}.landscape img{object-position:50% center}}

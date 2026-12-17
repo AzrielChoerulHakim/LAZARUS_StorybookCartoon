@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "orchestrationVersion": 1,
+  "project": {
+    "repository": "AzrielChoerulHakim/LAZARUS_StorybookCartoon",
+    "baseCommit": "4d4166fc8f53bfe5529e7665c37d6b541a3c2689",
+    "osRevision": "cacef5a60ecea38914084dce758e61fa4b8dc7f2"
+  },
+  "task": {
+    "type": "visual-revision",
+    "objective": "Make crayon a continuous site environment, not framed illustration plates",
+    "surfaces": [
+      "layout",
+      "illustration",
+      "static assets"
+    ],
+    "paths": [
+      "index.html",
+      "style.css",
+      "assets/",
+      "tests/",
+      "scripts/build.sh",
+      ".github/workflows/browser-qa.yml",
+      "execution-plan.json",
+      "STORYBOOK_R8.md"
+    ],
+    "preserve": [
+      "Pipit and Nara",
+      "licensed reference photo and credit",
+      "three projects",
+      "native scroll",
+      "existing finite hero motion",
+      "shared static build and gallery links"
+    ],
+    "acceptance": [
+      "full-width transparent landscape",
+      "continuous paper texture",
+      "open studio and closing scene",
+      "unboxed project mockups",
+      "margin decoration outside content",
+      "mobile without overlap",
+      "all nine SVGs decode and production routes serve"
+    ]
+  },
+  "visual": {
+    "directionId": "foreshore",
+    "existingIdentity": "Owner-renamed Storybook Cartoon, formerly Foreshore; catalogue not updated under this scope",
+    "priorDirectionId": "foreshore",
+    "rationale": "Keep owner-approved Storybook project identity; no claim it is a new locked catalogue family",
+    "changeAuthorization": "User explicitly requests reconstruction from zero",
+    "designContract": "",
+    "conceptMap": []
+  },
+  "skills": [
+    {
+      "role": "implementation",
+      "provider": "GitHub connector",
+      "basis": "Actual repository fetched; direct main authorized"
+    }
+  ],
+  "delivery": {
+    "mode": "direct-main",
+    "authorization": "User prior direct main instruction retained for same repo"
+  },
+  "qa": {
+    "commit": "",
+    "environment": "Source checks; R7 CI success; R8 CI pending",
+    "checks": [],
+    "limitations": [
+      "No screenshot review in host",
+      "Formal OS gate not run"
+    ]
+  },
+  "engineering": {
+    "version": 1,
+    "risks": [
+      {
+        "risk": "Remote photo unavailable",
+        "mitigation": "Original URL fallback and visible source link"
+      },
+      {
+        "risk": "Untested browser layout",
+        "mitigation": "Existing gated browser workflow"
+      }
+    ],
+    "rollback": {
+      "sourceCommit": "4d4166fc8f53bfe5529e7665c37d6b541a3c2689",
+      "procedure": "Revert fix commit if necessary; baseline has invalid SVG, so fix forward preferred",
+      "trigger": "Regression or user rejection",
+      "dataRecovery": "None; static site"
+    },
+    "regression": {
+      "mode": "existing-regression",
+      "reason": "Keep R7 browser and XML tests; assert full-width landscape, isolated margin art and new asset decode",
+      "evidence": "tests/browser.mjs"
+    },
+    "commands": [],
+    "security": {
+      "notes": "Static content only, no secrets or forms; external image with no-referrer",
+      "evidence": "index.html"
+    },
+    "deployment": null
+  }
+}
