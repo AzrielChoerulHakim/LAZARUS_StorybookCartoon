@@ -44,3 +44,17 @@
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.scene-image,.bird{transform:none!important}.scene-image{scale:1!important}}
 h1,h2,h3,.wordmark,.gallery,.chapter-copy p,.project-copy p{overflow-wrap:anywhere}
 @media(max-width:760px){.header-inner{grid-template-columns:minmax(0,1fr) minmax(0,auto)}.wordmark{max-width:100%}.wordmark img{flex-shrink:0}.wordmark span{min-width:0}.gallery{max-width:100%}.chapter-nav a{max-width:100%}}
+
+/* Text-only zoom must reflow rather than squeeze fixed-width flex children. */
+@media (max-width:760px){
+  .chapter-copy>*{max-width:100%}
+  .chapter-copy p,.project-copy p{max-width:min(100%,47ch)}
+  .button,.chapter-foot a{display:inline-block;max-width:100%;overflow-wrap:anywhere}
+  .button span,.chapter-foot a span{display:inline;margin-inline-start:.2em}
+  .button{padding-inline:clamp(.8rem,4vw,1.1rem)}
+  .header-inner{display:flex;flex-wrap:wrap;justify-content:space-between}
+  .header-inner .wordmark{flex:0 1 auto;min-width:0;max-width:100%}
+  .header-inner .gallery{flex:0 1 auto;min-width:0;max-width:100%}
+  .chapter-nav{order:3;flex-basis:100%;min-width:0}
+  .work-intro,.about-copy,.process-copy,.closing-copy,.project-copy,.footer{min-width:0;overflow-wrap:anywhere}
+}

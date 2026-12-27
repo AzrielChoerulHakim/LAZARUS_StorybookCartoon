@@ -57,7 +57,8 @@ async function checkPage(page,width,height,motion,js=true){
     await page.waitForFunction(()=>document.querySelector('.chapter-nav a[aria-current="location"]')?.hash==='#home');
     if(width===320||width===390){
       await page.addStyleTag({content:'html{font-size:200%}'});
-      assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'200% text overflow');
+      const reflow=await page.evaluate(()=>({width:innerWidth,scroll:document.documentElement.scrollWidth,offenders:[...document.querySelectorAll('body *')].filter(e=>{const r=e.getBoundingClientRect();return r.right>innerWidth+1&&r.width>0&&!e.closest('.scene-art')}).map(e=>({tag:e.tagName,cls:typeof e.className==='string'?e.className:'',right:Math.round(e.getBoundingClientRect().right)})).slice(0,12)}));
+      assert(reflow.scroll<=reflow.width+1,'200% text overflow: '+JSON.stringify(reflow));
     }
   }
   assert.deepEqual(errors,[]);
