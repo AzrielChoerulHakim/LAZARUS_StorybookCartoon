@@ -1,0 +1,46 @@
+@media (min-width:1800px){.hero-copy,.process-copy,.closing-copy{padding-left:var(--gutter)}}
+@media (max-width:1050px){.header-inner{gap:1rem;grid-template-columns:auto 1fr auto}.chapter-nav{justify-content:center;gap:.95rem}.hero-copy{padding-right:1.25rem}.hero-art{min-height:34rem}.process-copy,.closing-copy{padding-right:1.8rem}}
+@media (max-width:760px){
+  :root{--gutter:clamp(1rem,5vw,2rem);--bird-size:4.75rem}
+  html{scroll-padding-top:.75rem}
+  .header{position:relative}
+  .header-inner{grid-template-columns:1fr auto;column-gap:.75rem;row-gap:.35rem;padding-block:.7rem}
+  .wordmark{font-size:1.7rem}.wordmark img{width:2.4rem;height:2.4rem}.gallery{font-size:.85rem}
+  .chapter-nav{grid-row:2;grid-column:1/-1;justify-content:space-between;gap:.2rem .55rem;flex-wrap:wrap}
+  .chapter-nav a{font-size:.88rem;padding-inline:.25rem}
+  .hero,.about-layout,.process-layout,.closing-layout{grid-template-columns:minmax(0,1fr)}
+  .hero-copy,.process-copy,.closing-copy{padding:clamp(2rem,7vw,4rem) var(--gutter);gap:1.2rem}
+  .hero-copy h1{font-size:clamp(2.65rem,10vw,4.9rem);max-width:15ch}
+  .hero-copy .lead{max-width:42ch}
+  .hero-art{min-height:0;aspect-ratio:1.12;border-radius:0 0 24% 0 / 0 0 7% 0}
+  .hero-art .scene-image{object-position:61% center}
+  .hero-art .bird{left:50%;bottom:9%}
+  .chapter-foot{font-size:.875rem;align-items:flex-start;flex-direction:column;gap:.15rem;padding-block:.7rem}
+  .about{padding:3.5rem 0}
+  .about-layout{gap:2rem}
+  .journey-art{aspect-ratio:1.22}
+  .process-copy,.closing-copy{padding-block:3.25rem}
+  .studio-art,.twilight-art{min-height:0;aspect-ratio:1.22;border-radius:0}
+  .work{padding:3.75rem 0}
+  .work-intro{align-items:flex-end;margin-bottom:2rem}
+  .work-bird{width:3.75rem;margin:0}
+  .projects,.project-feature{grid-template-columns:minmax(0,1fr);gap:1rem}
+  .projects{gap:2.5rem}
+  .project-feature{grid-column:auto;padding-bottom:2rem}
+  .project-feature .project-copy,.project-copy{padding-top:.7rem}
+  .project-book{margin-top:0}
+  .artifact{padding:.5rem}
+  .footer{flex-direction:column;gap:.25rem}
+}
+@media(max-width:390px){
+  .chapter-nav{justify-content:flex-start;gap:.15rem .55rem}
+  .chapter-nav a{padding-inline:.15rem}
+  .hero-copy h1{font-size:clamp(2.45rem,9.8vw,3.1rem)}
+  .work-intro{display:block;position:relative}
+  .work-bird{margin:.8rem 0 0}
+  .steps li{grid-template-columns:1fr;gap:.3rem}
+}
+@media (max-height:520px) and (min-width:761px){.header{position:relative}html{scroll-padding-top:0}.hero-art,.studio-art,.twilight-art{min-height:29rem}.hero-copy{padding-block:2.5rem}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.scene-image,.bird{transform:none!important}.scene-image{scale:1!important}}
+h1,h2,h3,.wordmark,.gallery,.chapter-copy p,.project-copy p{overflow-wrap:anywhere}
+@media(max-width:760px){.header-inner{grid-template-columns:minmax(0,1fr) minmax(0,auto)}.wordmark{max-width:100%}.wordmark img{flex-shrink:0}.wordmark span{min-width:0}.gallery{max-width:100%}.chapter-nav a{max-width:100%}}

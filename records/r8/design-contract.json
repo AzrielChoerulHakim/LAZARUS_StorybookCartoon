@@ -1,0 +1,326 @@
+{
+  "schemaVersion": 1,
+  "project": {
+    "name": "Foreshore / The Field Notebook",
+    "audience": "Prospective portfolio clients and design reviewers",
+    "primaryTask": "Understand the fictional designer’s approach through one concrete interactive project",
+    "thesis": "A personal field notebook makes the passage from observation to decision readable."
+  },
+  "facts": [
+    {
+      "id": "F1",
+      "claim": "Foreshore is a fictional personal portfolio demonstration, not a real client identity.",
+      "source": "Project brief and previous main commit b430f13",
+      "status": "verified"
+    },
+    {
+      "id": "F2",
+      "claim": "The prior Foreshore concept explores marine observations, three illustrative verdicts and a 256-bit proposed frame.",
+      "source": "Previous main index.html; supplied Foreshore concept",
+      "status": "verified"
+    },
+    {
+      "id": "F3",
+      "claim": "Halfmile uses sticky stages, scroll-derived progress and synchronized narrative/data.",
+      "source": "Project halfmile-landing.html lines 46–54, 500–550",
+      "status": "verified"
+    },
+    {
+      "id": "F4",
+      "claim": "Portrait of a man (Unsplash) is listed as CC0 by Wikimedia Commons; it is not a photo of the fictional persona.",
+      "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_man_(Unsplash).jpg",
+      "status": "verified"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "A",
+      "name": "Field notebook",
+      "contentOrder": [
+        "Profile",
+        "Selected work",
+        "Three evidence studies",
+        "Feedback samples",
+        "Colophon"
+      ],
+      "readingGrammar": "Serif thesis, sans prose, aligned evidence labels",
+      "media": "Stock portrait separate from original contour diagrams",
+      "interaction": "Sticky evidence exchange, inline interactive specimen",
+      "evidenceIds": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "tradeoff": "Best balances personality and concrete design work; long desktop narrative"
+    },
+    {
+      "id": "B",
+      "name": "Artifact archive",
+      "contentOrder": [
+        "Work index",
+        "Case files",
+        "Profile",
+        "Feedback"
+      ],
+      "readingGrammar": "Dense catalog index and compact sans folios",
+      "media": "Thumbnails and document excerpts",
+      "interaction": "Filter and open case files",
+      "evidenceIds": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "tradeoff": "Efficient scan but weak personal introduction"
+    },
+    {
+      "id": "C",
+      "name": "Personal letter",
+      "contentOrder": [
+        "Letter",
+        "Portrait",
+        "Approach",
+        "Case study",
+        "Feedback"
+      ],
+      "readingGrammar": "Continuous serif reading with marginal captions",
+      "media": "Single portrait and in-flow figures",
+      "interaction": "Native linear scroll",
+      "evidenceIds": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "tradeoff": "Warm but less opportunity for interactive craft"
+    },
+    {
+      "id": "D",
+      "name": "Decision terminal",
+      "contentOrder": [
+        "Interactive verdict",
+        "Logic",
+        "Profile",
+        "Feedback"
+      ],
+      "readingGrammar": "Monospace records and concise headings",
+      "media": "Working sample decision display",
+      "interaction": "Direct selection before reading",
+      "evidenceIds": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "tradeoff": "Technical audience first; too close to the previous dashboard"
+    },
+    {
+      "id": "E",
+      "name": "Exhibition walk",
+      "contentOrder": [
+        "Visual artifacts",
+        "Annotations",
+        "Profile",
+        "Feedback"
+      ],
+      "readingGrammar": "Large captions and horizontal labels",
+      "media": "Panoramic original diagrams",
+      "interaction": "Native sideways gallery",
+      "evidenceIds": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "tradeoff": "Good for comparison but horizontal interaction raises mobile friction"
+    },
+    {
+      "id": "F",
+      "name": "Interview",
+      "contentOrder": [
+        "Profile Q&A",
+        "Method",
+        "Work",
+        "Feedback"
+      ],
+      "readingGrammar": "Question/answer hierarchy with readable measure",
+      "media": "Portrait and supporting figure",
+      "interaction": "Expandable interview answers",
+      "evidenceIds": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "tradeoff": "Risks fabricated personal claims and hides content"
+    },
+    {
+      "id": "G",
+      "name": "Protocol folio",
+      "contentOrder": [
+        "Specification",
+        "Bit layout",
+        "Case interpretation",
+        "Profile",
+        "Feedback"
+      ],
+      "readingGrammar": "Tabular numerals and technical report hierarchy",
+      "media": "Technical schema",
+      "interaction": "Jump links and copy action",
+      "evidenceIds": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "tradeoff": "Evidence precise but too specialized for general portfolio viewers"
+    }
+  ],
+  "selection": {
+    "conceptId": "A",
+    "reason": "F1 needs personal context; F2 supplies a real interface artifact; F3 motivates narrative coherence without copying Halfmile."
+  },
+  "signature": {
+    "description": "A persistent contour instrument changes with the evidence chapter while the reader retains context.",
+    "evidenceIds": [
+      "F2",
+      "F3"
+    ],
+    "benefit": "Compare observation, interpretation and decision without losing spatial context.",
+    "fallback": "Each chapter includes a complete inline figure and explanatory copy."
+  },
+  "decisions": [
+    {
+      "choice": "Profile before project",
+      "evidenceIds": [
+        "F1"
+      ],
+      "reason": "Personal portfolio, not a SaaS page",
+      "tradeoff": "One extra introduction before the technical demo"
+    },
+    {
+      "choice": "Original contour instrument with three states",
+      "evidenceIds": [
+        "F2",
+        "F3"
+      ],
+      "reason": "Show the process instead of selling a generic feature",
+      "tradeoff": "Desktop sticky behavior needs browser verification"
+    },
+    {
+      "choice": "Cobalt Current palette with cool-blue reading surface and chartreuse signal",
+      "evidenceIds": [
+        "F1",
+        "F2"
+      ],
+      "reason": "Distinct personal portfolio character and marine instrument legibility; explicitly avoid recurring cream per owner direction",
+      "tradeoff": "Strong chromatic fields require contrast and rendered review"
+    }
+  ],
+  "avoid": [
+    "No fake clients or statistics",
+    "No repeated cards or decorative serial numbers",
+    "No Halfmile poster layout, red palette or courier graphics",
+    "Do not default to cream, beige or warm off-white; color must be project-specific."
+  ],
+  "comparison": {
+    "projects": [
+      {
+        "name": "Halfmile",
+        "structure": "Hero poster, text wipe, live timeline, route map, service sections"
+      }
+    ],
+    "note": "Foreshore uses an editorial portrait and a single evidence exchange, not Halfmile's four pinned stages."
+  },
+  "typography": {
+    "spec": "TYPE_SPEC.md",
+    "contentSource": "Editorial draft for fictional portfolio, identical text in three specimens",
+    "specimens": [
+      {
+        "id": "A",
+        "path": "type-specimens.html",
+        "content": "I design interfaces for things that are difficult to read.\nA forecast, a map, a decision. I’m drawn to the space between knowing something and knowing what to do about it.\nForeshore / Marine decision interface\nRead the case study"
+      },
+      {
+        "id": "B",
+        "path": "type-specimens.html",
+        "content": "I design interfaces for things that are difficult to read.\nA forecast, a map, a decision. I’m drawn to the space between knowing something and knowing what to do about it.\nForeshore / Marine decision interface\nRead the case study"
+      },
+      {
+        "id": "C",
+        "path": "type-specimens.html",
+        "content": "I design interfaces for things that are difficult to read.\nA forecast, a map, a decision. I’m drawn to the space between knowing something and knowing what to do about it.\nForeshore / Marine decision interface\nRead the case study"
+      }
+    ],
+    "chosenId": "B",
+    "reason": "Serif headline reads as a personal field note, sans interface labels retain precision.",
+    "fontRights": "Only installed Georgia and system sans; no font binaries distributed.",
+    "fallback": "Georgia, Times New Roman, serif; system-ui, Arial, sans-serif."
+  },
+  "voice": {
+    "spec": "TONE_OF_VOICE.md",
+    "language": "en",
+    "tone": "professional-conversational",
+    "audience": "Prospective clients and design reviewers",
+    "pronouns": "First person only within clearly labelled fictional profile; neutral technical explanations elsewhere.",
+    "rationale": "Concrete short sentences and restrained personal observations make work understandable.",
+    "source": "Fictional editorial proposal from the user's portfolio brief and existing concept.",
+    "evidenceIds": [
+      "F1",
+      "F2"
+    ],
+    "preferred": [
+      "observation",
+      "evidence",
+      "decision",
+      "sample"
+    ],
+    "avoid": [
+      "revolutionary",
+      "unlock",
+      "world-class",
+      "trusted by"
+    ],
+    "samples": [
+      {
+        "id": "opening",
+        "text": "I design interfaces for things that are difficult to read."
+      },
+      {
+        "id": "evidence",
+        "text": "A forecast, a map, a decision. I’m drawn to the space between knowing something and knowing what to do about it."
+      },
+      {
+        "id": "action",
+        "text": "Read the case study"
+      }
+    ],
+    "approval": "editorial-draft"
+  },
+  "mobile": {
+    "spec": "MOBILE_VISUAL_QA.md",
+    "readingOrder": "Profile copy, separate portrait, work introduction, each study with its inline figure, sample decision, feedback, colophon.",
+    "illustrationPolicy": "Art sits in normal flow on narrow and short screens. Never cover copy. Portrait crops centrally.",
+    "motionFallback": "No JS and reduced motion use inline complete figures; desktop sticky enhancement only on large screens.",
+    "riskAreas": [
+      "Hero title wrapping",
+      "Sticky panel and chapter visibility",
+      "Verdict controls and figure labels",
+      "Portrait loading failure"
+    ],
+    "sections": [
+      "intro",
+      "work",
+      "method",
+      "experiment",
+      "feedback",
+      "contact"
+    ]
+  },
+  "qa": {
+    "commit": "",
+    "environment": "Color revision: pending browser inspection",
+    "screenshots": [],
+    "mobileInspections": [],
+    "checks": [],
+    "reviews": [],
+    "independentReview": {
+      "status": "not-tested",
+      "notes": "No independent review yet."
+    }
+  }
+}

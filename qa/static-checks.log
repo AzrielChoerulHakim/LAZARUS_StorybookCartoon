@@ -1,0 +1,37 @@
+Valid SVG: public/assets/farewell.svg
+Valid SVG: public/assets/jalan.svg
+Valid SVG: public/assets/landscape.svg
+Valid SVG: public/assets/paper.svg
+Valid SVG: public/assets/pasar.svg
+Valid SVG: public/assets/pipit.svg
+Valid SVG: public/assets/studio.svg
+Valid SVG: public/assets/tumbuh.svg
+Valid SVG: public/assets/verge.svg
+Valid WebP container: public/assets/world/journey.webp 358194
+Valid WebP container: public/assets/world/morning.webp 403882
+Valid WebP container: public/assets/world/twilight.webp 303150
+Valid WebP container: public/assets/world/workshop.webp 399048
+All local runtime references, chapter anchors, original projects, fonts and CTA links exist.
+✔ scroll pose is bounded, deterministic and reversible (2.583365ms)
+✔ static preference and mobile have exactly zero motion (0.188091ms)
+✔ same chapter is selected on reverse, end and direct section positions (0.207545ms)
+✔ scene update writes finite transform-only offsets (0.210672ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 160.159258
+COMPLETE: brief contract · 0 blockers
+Evidence completeness only; no originality or accessibility certification.
+COMPLETE: design contract · 0 blockers
+Evidence completeness only; no originality or accessibility certification.
+COMPLETE: design contract · 0 blockers
+Evidence completeness only; no originality or accessibility certification.
+{
+  "stage": "plan",
+  "status": "complete",
+  "scope": "Recorded evidence, scope and source checks only; no independent artistic, accessibility or production certification"
+}

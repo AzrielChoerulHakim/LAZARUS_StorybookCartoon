@@ -1,0 +1,1 @@
+Indonesian first person for a clearly fictional portfolio. Warm, concrete, professional; no unverified credentials or client outcomes. Pipit is a visual companion, not the professional subject. Photo attribution is explicit.

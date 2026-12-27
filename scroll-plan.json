@@ -2,36 +2,81 @@
   "schemaVersion": 1,
   "project": {
     "name": "Storybook Kartun",
-    "audience": "Portfolio visitors",
+    "audience": "Prospective Lazarus Dev portfolio clients and illustration/design reviewers",
     "readerJobs": [
       "explore-portfolio",
-      "scan-chapters"
+      "scan-chapters",
+      "understand-space"
     ],
-    "constraints": "Native scrolling, no sticky or scrub",
+    "constraints": "No scroll lock, animations confined to artwork, layout stable.",
     "baseline": "semantic-document"
   },
   "evidence": [
     {
-      "id": "R6",
-      "claim": "User explicitly prefers fewer animations and a character-led visual identity.",
-      "source": "User brief",
+      "id": "F1",
+      "claim": "Original Pipit plus authored portfolio illustrations in user repository; newly commissioned generated original scenes.",
+      "source": "Base assets/, user-approved reconstruction; generated art commissioned in this session.",
       "status": "verified",
       "tags": [
+        "licensed-media",
         "verified-sections"
       ]
     }
   ],
-  "selections": [],
-  "noScrollReason": "Portfolio is short and sections are directly navigable. No scroll-linked effect needed.",
-  "rejected": [
+  "selections": [
     {
       "systemId": "depth-parallax-theatre",
-      "reason": "Storybook needs actual landscape and readable static illustration, not added depth motion."
+      "why": "The rural scenes have depth and the bird follows the world; limited displacement clarifies layered geography.",
+      "readerBenefit": "See movement while retaining legible copy and stable artwork.",
+      "implementation": "Bounded transform of image and Pipit within clipped art figures using section progress; no animation loop at rest.",
+      "stateSource": "Single scroll and resize-driven requestAnimationFrame scheduler; active chapter from same frame.",
+      "sourceBasis": "docs-reviewed",
+      "evidenceIds": [
+        "F1"
+      ],
+      "nonTransferable": [
+        "Other website composition and artwork",
+        "Other website animation source code and visual signature"
+      ],
+      "rejectionConsidered": "Native scrolling keeps text and controls available; no pinning theater or scroll snap.",
+      "fallback": {
+        "noJs": "Native anchors and complete static scenes in semantic HTML.",
+        "reducedMotion": "Zero displacement on images and Pipit; chapter index stays functional.",
+        "mobile": "Natural scrolling, no sticky nav, restrained or zero scene displacement."
+      }
+    },
+    {
+      "systemId": "chapter-index-sync",
+      "why": "Five real chapters with distinct purposes merit persistent orientation.",
+      "readerBenefit": "Quickly locate profile, project process and original works.",
+      "implementation": "Native anchor links; one active chapter computed from visible section position; no forced hash change.",
+      "stateSource": "Single scroll and resize-driven requestAnimationFrame scheduler; active chapter from same frame.",
+      "sourceBasis": "docs-reviewed",
+      "evidenceIds": [
+        "F1"
+      ],
+      "nonTransferable": [
+        "Other website composition and artwork",
+        "Other website animation source code and visual signature"
+      ],
+      "rejectionConsidered": "Native scrolling keeps text and controls available; no pinning theater or scroll snap.",
+      "fallback": {
+        "noJs": "Native anchors and complete static scenes in semantic HTML.",
+        "reducedMotion": "Zero displacement on images and Pipit; chapter index stays functional.",
+        "mobile": "Natural scrolling, no sticky nav, restrained or zero scene displacement."
+      }
+    }
+  ],
+  "noScrollReason": "",
+  "rejected": [
+    {
+      "systemId": "horizontal-editorial-gallery",
+      "reason": "Vertical document better supports work captions, keyboard navigation and narrow screens."
     }
   ],
   "qa": {
     "reviewedCommit": "",
-    "environment": "Not yet browser-reviewed",
+    "environment": "",
     "checks": []
   }
 }

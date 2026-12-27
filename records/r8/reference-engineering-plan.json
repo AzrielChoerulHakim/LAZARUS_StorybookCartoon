@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "project": {
+    "name": "Storybook Kartun",
+    "audience": "Portfolio visitors",
+    "goal": "Understand Nara's example work",
+    "readerJobs": [
+      "review-portfolio"
+    ],
+    "constraints": "No copied brand assets or interaction code"
+  },
+  "evidence": [
+    {
+      "id": "R6",
+      "claim": "Existing storybook landscape and work illustrations are authored assets in this repository.",
+      "source": "index.html and assets/*.svg",
+      "status": "verified",
+      "tags": [
+        "verified-artifact"
+      ]
+    }
+  ],
+  "selections": [],
+  "noMechanismReason": "Reference is art direction, not an interaction mechanism. Native document flow and a finite decorative blink suffice.",
+  "rejectedAlternatives": [
+    {
+      "mechanismId": "meaningful-media-reveal",
+      "reason": "The storybook opening needs visible illustrations without staged media reveal."
+    }
+  ],
+  "qa": {
+    "reviewedCommit": "",
+    "environment": "Not yet browser-reviewed",
+    "checks": []
+  }
+}

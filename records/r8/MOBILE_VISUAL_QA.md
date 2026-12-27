@@ -1,0 +1,1 @@
+R6 mobile plan: header wraps; reading order home, about, work, process, contact. Landscape crop keeps Pipit centered; photo and copy separate; projects stack. No sticky overlays. 320/390 and landscape CI screenshots required; actual visual review pending.

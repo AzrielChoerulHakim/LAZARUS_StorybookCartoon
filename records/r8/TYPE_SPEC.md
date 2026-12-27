@@ -1,0 +1,2 @@
+# R6 typography
+Same copy: “Hal-hal kecil, dibuat dengan hati.” Three grammars in type-specimens.html: literary serif, compact poster, neutral sans. Literary serif selected for calm reading cadence; compact poster rejected as too emphatic, all-sans rejected as lacking illustrated-book voice. Georgia/Times New Roman system serif for headings, Arial/Helvetica system sans for text and controls, no distributed font binaries. Body 16–17px, 1.65 leading, ~49ch reading measure, responsive clamp titles. No verified rendered 200% zoom or visual QA yet.

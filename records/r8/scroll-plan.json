@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "project": {
+    "name": "Storybook Kartun",
+    "audience": "Portfolio visitors",
+    "readerJobs": [
+      "explore-portfolio",
+      "scan-chapters"
+    ],
+    "constraints": "Native scrolling, no sticky or scrub",
+    "baseline": "semantic-document"
+  },
+  "evidence": [
+    {
+      "id": "R6",
+      "claim": "User explicitly prefers fewer animations and a character-led visual identity.",
+      "source": "User brief",
+      "status": "verified",
+      "tags": [
+        "verified-sections"
+      ]
+    }
+  ],
+  "selections": [],
+  "noScrollReason": "Portfolio is short and sections are directly navigable. No scroll-linked effect needed.",
+  "rejected": [
+    {
+      "systemId": "depth-parallax-theatre",
+      "reason": "Storybook needs actual landscape and readable static illustration, not added depth motion."
+    }
+  ],
+  "qa": {
+    "reviewedCommit": "",
+    "environment": "Not yet browser-reviewed",
+    "checks": []
+  }
+}

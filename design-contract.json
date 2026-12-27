@@ -1,326 +1,316 @@
 {
   "schemaVersion": 1,
   "project": {
-    "name": "Foreshore / The Field Notebook",
-    "audience": "Prospective portfolio clients and design reviewers",
-    "primaryTask": "Understand the fictional designer’s approach through one concrete interactive project",
-    "thesis": "A personal field notebook makes the passage from observation to decision readable."
+    "name": "Storybook Kartun — Nara",
+    "audience": "Prospective Lazarus Dev portfolio clients and illustration/design reviewers",
+    "primaryTask": "Explore the character-led portfolio and see original concept work.",
+    "thesis": "A rural illustrator’s field journal turns observation into crafted work, told by Pipit across five native-scroll chapters."
   },
   "facts": [
     {
       "id": "F1",
-      "claim": "Foreshore is a fictional personal portfolio demonstration, not a real client identity.",
-      "source": "Project brief and previous main commit b430f13",
+      "claim": "Nara is a fictional designer and Pipit the recurring pencil-carrying bird.",
+      "source": "Base index.html and assets/pipit.svg",
       "status": "verified"
     },
     {
       "id": "F2",
-      "claim": "The prior Foreshore concept explores marine observations, three illustrative verdicts and a 256-bit proposed frame.",
-      "source": "Previous main index.html; supplied Foreshore concept",
+      "claim": "Three authored fictional concepts: Pasar Pagi, Ruang Tumbuh, Jalan Kecil.",
+      "source": "Base index.html and assets/pasar.svg, tumbuh.svg, jalan.svg",
       "status": "verified"
     },
     {
       "id": "F3",
-      "claim": "Halfmile uses sticky stages, scroll-derived progress and synchronized narrative/data.",
-      "source": "Project halfmile-landing.html lines 46–54, 500–550",
-      "status": "verified"
-    },
-    {
-      "id": "F4",
-      "claim": "Portrait of a man (Unsplash) is listed as CC0 by Wikimedia Commons; it is not a photo of the fictional persona.",
-      "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_man_(Unsplash).jpg",
+      "claim": "Owner explicitly requests total reconstruction in same official Storybook direction.",
+      "source": "Owner brief; Design OS visual-directions.json",
       "status": "verified"
     }
   ],
   "concepts": [
     {
-      "id": "A",
-      "name": "Field notebook",
+      "id": "living-storybook",
+      "name": "Buku kecil yang hidup",
       "contentOrder": [
-        "Profile",
-        "Selected work",
-        "Three evidence studies",
-        "Feedback samples",
-        "Colophon"
+        "Greeting and landscape",
+        "Observation and profile",
+        "Workshop and process",
+        "Three-piece exhibition",
+        "Twilight and real CTA"
       ],
-      "readingGrammar": "Serif thesis, sans prose, aligned evidence labels",
-      "media": "Stock portrait separate from original contour diagrams",
-      "interaction": "Sticky evidence exchange, inline interactive specimen",
+      "readingGrammar": "Narrative sequence with large picture-book illustrations, direct anchor navigation and artifact-first exhibition.",
+      "media": "Original generated crayon-gouache scenes with existing authored Pipit and portfolio artifacts.",
+      "interaction": "Native scroll; one RAF for bounded parallax and current chapter. Native work disclosure.",
       "evidenceIds": [
         "F1",
         "F2",
         "F3"
       ],
-      "tradeoff": "Best balances personality and concrete design work; long desktop narrative"
-    },
-    {
-      "id": "B",
-      "name": "Artifact archive",
-      "contentOrder": [
-        "Work index",
-        "Case files",
-        "Profile",
-        "Feedback"
-      ],
-      "readingGrammar": "Dense catalog index and compact sans folios",
-      "media": "Thumbnails and document excerpts",
-      "interaction": "Filter and open case files",
-      "evidenceIds": [
-        "F1",
-        "F2",
-        "F3"
-      ],
-      "tradeoff": "Efficient scan but weak personal introduction"
-    },
-    {
-      "id": "C",
-      "name": "Personal letter",
-      "contentOrder": [
-        "Letter",
-        "Portrait",
-        "Approach",
-        "Case study",
-        "Feedback"
-      ],
-      "readingGrammar": "Continuous serif reading with marginal captions",
-      "media": "Single portrait and in-flow figures",
-      "interaction": "Native linear scroll",
-      "evidenceIds": [
-        "F1",
-        "F2",
-        "F3"
-      ],
-      "tradeoff": "Warm but less opportunity for interactive craft"
-    },
-    {
-      "id": "D",
-      "name": "Decision terminal",
-      "contentOrder": [
-        "Interactive verdict",
-        "Logic",
-        "Profile",
-        "Feedback"
-      ],
-      "readingGrammar": "Monospace records and concise headings",
-      "media": "Working sample decision display",
-      "interaction": "Direct selection before reading",
-      "evidenceIds": [
-        "F1",
-        "F2",
-        "F3"
-      ],
-      "tradeoff": "Technical audience first; too close to the previous dashboard"
-    },
-    {
-      "id": "E",
-      "name": "Exhibition walk",
-      "contentOrder": [
-        "Visual artifacts",
-        "Annotations",
-        "Profile",
-        "Feedback"
-      ],
-      "readingGrammar": "Large captions and horizontal labels",
-      "media": "Panoramic original diagrams",
-      "interaction": "Native sideways gallery",
-      "evidenceIds": [
-        "F1",
-        "F2",
-        "F3"
-      ],
-      "tradeoff": "Good for comparison but horizontal interaction raises mobile friction"
-    },
-    {
-      "id": "F",
-      "name": "Interview",
-      "contentOrder": [
-        "Profile Q&A",
-        "Method",
-        "Work",
-        "Feedback"
-      ],
-      "readingGrammar": "Question/answer hierarchy with readable measure",
-      "media": "Portrait and supporting figure",
-      "interaction": "Expandable interview answers",
-      "evidenceIds": [
-        "F1",
-        "F2",
-        "F3"
-      ],
-      "tradeoff": "Risks fabricated personal claims and hides content"
-    },
-    {
-      "id": "G",
-      "name": "Protocol folio",
-      "contentOrder": [
-        "Specification",
-        "Bit layout",
-        "Case interpretation",
-        "Profile",
-        "Feedback"
-      ],
-      "readingGrammar": "Tabular numerals and technical report hierarchy",
-      "media": "Technical schema",
-      "interaction": "Jump links and copy action",
-      "evidenceIds": [
-        "F1",
-        "F2",
-        "F3"
-      ],
-      "tradeoff": "Evidence precise but too specialized for general portfolio viewers"
+      "tradeoff": "Rich assets require compression; movement must not block content."
     }
   ],
   "selection": {
-    "conceptId": "A",
-    "reason": "F1 needs personal context; F2 supplies a real interface artifact; F3 motivates narrative coherence without copying Halfmile."
+    "conceptId": "living-storybook",
+    "reason": "F1 and F2 supply a genuine recurring character and tangible portfolio. The five scenes directly realize F3."
   },
   "signature": {
-    "description": "A persistent contour instrument changes with the evidence chapter while the reader retains context.",
+    "description": "Pipit recurs inside the evolving landscape; reader follows observation, making, exhibition, twilight through native scroll.",
     "evidenceIds": [
-      "F2",
-      "F3"
+      "F1",
+      "F2"
     ],
-    "benefit": "Compare observation, interpretation and decision without losing spatial context.",
-    "fallback": "Each chapter includes a complete inline figure and explanatory copy."
+    "benefit": "Connect the portfolio evidence to the creative process and retain reader orientation.",
+    "fallback": "Static picture-book scenes and native anchors preserve full narrative and artifacts."
   },
   "decisions": [
     {
-      "choice": "Profile before project",
-      "evidenceIds": [
-        "F1"
-      ],
-      "reason": "Personal portfolio, not a SaaS page",
-      "tradeoff": "One extra introduction before the technical demo"
-    },
-    {
-      "choice": "Original contour instrument with three states",
-      "evidenceIds": [
-        "F2",
-        "F3"
-      ],
-      "reason": "Show the process instead of selling a generic feature",
-      "tradeoff": "Desktop sticky behavior needs browser verification"
-    },
-    {
-      "choice": "Cobalt Current palette with cool-blue reading surface and chartreuse signal",
+      "choice": "Pine, lagoon, terracotta and lavender geographical palette",
       "evidenceIds": [
         "F1",
+        "F3"
+      ],
+      "tradeoff": "Need dark solid text surfaces.",
+      "benefit": "Supports countryside and workshop narrative, not studio default skin."
+    },
+    {
+      "choice": "Three asymmetrical artifact compositions",
+      "evidenceIds": [
         "F2"
       ],
-      "reason": "Distinct personal portfolio character and marine instrument legibility; explicitly avoid recurring cream per owner direction",
-      "tradeoff": "Strong chromatic fields require contrast and rendered review"
+      "tradeoff": "Mobile collapses to one adjacent caption per artifact.",
+      "benefit": "Show meaningful work first, no template card grid."
     }
   ],
   "avoid": [
-    "No fake clients or statistics",
-    "No repeated cards or decorative serial numbers",
-    "No Halfmile poster layout, red palette or courier graphics",
-    "Do not default to cream, beige or warm off-white; color must be project-specific."
+    {
+      "pattern": "Generic repeated cards and UI chips",
+      "reason": "Repeated UI cards flatten the story and artifacts."
+    },
+    {
+      "pattern": "Stock portrait falsely attributed to fictional Nara",
+      "reason": "A real person is not the fictional persona."
+    },
+    {
+      "pattern": "Forced scroll and busy art behind prose",
+      "reason": "Reading and motion safety take priority."
+    },
+    {
+      "pattern": "Decorative labels that do not aid navigation",
+      "reason": "Chapter identifiers already serve navigation."
+    }
   ],
   "comparison": {
     "projects": [
       {
-        "name": "Halfmile",
-        "structure": "Hero poster, text wipe, live timeline, route map, service sections"
+        "name": "Storybook R8",
+        "contentOrder": [
+          "Greeting",
+          "Profile",
+          "Work",
+          "Process",
+          "Contact"
+        ],
+        "readingGrammar": "Centered literary headline and repeated prose/figure rows",
+        "interaction": "Native anchors and details, image failure fallback"
       }
     ],
-    "note": "Foreshore uses an editorial portrait and a single evidence exchange, not Halfmile's four pinned stages."
+    "note": "R9 deliberately reorders making before exhibition; landscape is first-view art and repeated Pipit belongs to each scene. Other live directions not inspected."
   },
   "typography": {
     "spec": "TYPE_SPEC.md",
-    "contentSource": "Editorial draft for fictional portfolio, identical text in three specimens",
+    "contentSource": "Base index.html, fictional persona opening and CTA (same genuine copy)",
     "specimens": [
       {
         "id": "A",
         "path": "type-specimens.html",
-        "content": "I design interfaces for things that are difficult to read.\nA forecast, a map, a decision. I’m drawn to the space between knowing something and knowing what to do about it.\nForeshore / Marine decision interface\nRead the case study"
+        "content": "Hal-hal kecil, dibuat dengan hati.\nNara — ilustrasi & desain\nAku menggambar, menyusun cerita, dan merancang hal-hal yang bisa dipakai sehari-hari.\nJelajahi karya"
       },
       {
         "id": "B",
         "path": "type-specimens.html",
-        "content": "I design interfaces for things that are difficult to read.\nA forecast, a map, a decision. I’m drawn to the space between knowing something and knowing what to do about it.\nForeshore / Marine decision interface\nRead the case study"
+        "content": "Hal-hal kecil, dibuat dengan hati.\nNara — ilustrasi & desain\nAku menggambar, menyusun cerita, dan merancang hal-hal yang bisa dipakai sehari-hari.\nJelajahi karya"
       },
       {
         "id": "C",
         "path": "type-specimens.html",
-        "content": "I design interfaces for things that are difficult to read.\nA forecast, a map, a decision. I’m drawn to the space between knowing something and knowing what to do about it.\nForeshore / Marine decision interface\nRead the case study"
+        "content": "Hal-hal kecil, dibuat dengan hati.\nNara — ilustrasi & desain\nAku menggambar, menyusun cerita, dan merancang hal-hal yang bisa dipakai sehari-hari.\nJelajahi karya"
       }
     ],
-    "chosenId": "B",
-    "reason": "Serif headline reads as a personal field note, sans interface labels retain precision.",
-    "fontRights": "Only installed Georgia and system sans; no font binaries distributed.",
-    "fallback": "Georgia, Times New Roman, serif; system-ui, Arial, sans-serif."
+    "chosenId": "A",
+    "reason": "Sequential story heading with clear hierarchy matches the portfolio journey.",
+    "fontRights": "Fraunces and Nunito from local open-source artifacts, SIL OFL 1.1 texts included.",
+    "fallback": "Georgia / serif and system-ui / sans-serif",
+    "grammarPlan": {
+      "schemaVersion": 1,
+      "readerTask": "Follow Nara’s journey and explore original concepts",
+      "taskTags": [
+        "follow",
+        "explore",
+        "scan"
+      ],
+      "thesis": "Warm expressive literary title, plain clear supporting text.",
+      "contentSource": "Base index.html, fictional persona opening and CTA (same genuine copy)",
+      "language": "id",
+      "specimens": [
+        {
+          "specimenId": "A",
+          "grammarId": "kinetic-sequence",
+          "readingOrder": "Headline, role, paragraph, CTA",
+          "composition": "Single staggered story column",
+          "hierarchy": "Headline first, role secondary",
+          "rationale": "Test a different reading structure using identical supported text.",
+          "tradeoff": "Less dense than artifact catalogue"
+        },
+        {
+          "specimenId": "B",
+          "grammarId": "specimen-gallery",
+          "readingOrder": "Role, headline, paragraph, CTA",
+          "composition": "Side-by-side role and specimen",
+          "hierarchy": "Role foregrounded",
+          "rationale": "Test a different reading structure using identical supported text.",
+          "tradeoff": "Personality subordinated to label"
+        },
+        {
+          "specimenId": "C",
+          "grammarId": "dialogue-annotation",
+          "readingOrder": "Role, headline, marginal paragraph, CTA",
+          "composition": "Two editorial columns",
+          "hierarchy": "Headline balanced with note",
+          "rationale": "Test a different reading structure using identical supported text.",
+          "tradeoff": "On small screens marginal note loses distinction"
+        }
+      ],
+      "roles": [
+        {
+          "id": "title",
+          "purpose": "title for readable story and controls",
+          "example": "Hal-hal kecil, dibuat dengan hati.",
+          "family": "Fraunces bold",
+          "license": "SIL OFL 1.1",
+          "source": "assets/fonts/ with OFL texts",
+          "fallback": "Georgia, serif",
+          "size": "clamp(2.8rem,6.4vw,6.5rem)",
+          "leading": "0.94",
+          "tracking": "-0.05em",
+          "measure": "12ch",
+          "mobile": "Fluid reflow, no fixed copy height or clipping."
+        },
+        {
+          "id": "heading",
+          "purpose": "heading for readable story and controls",
+          "example": "Dari kertas kosong ke bentuk nyata.",
+          "family": "Fraunces bold",
+          "license": "SIL OFL 1.1",
+          "source": "assets/fonts/ with OFL texts",
+          "fallback": "Georgia, serif",
+          "size": "clamp(2rem,4.2vw,4.5rem)",
+          "leading": "1.02",
+          "tracking": "-0.035em",
+          "measure": "18ch",
+          "mobile": "Fluid reflow, no fixed copy height or clipping."
+        },
+        {
+          "id": "body",
+          "purpose": "body for readable story and controls",
+          "example": "Aku menggambar, menyusun cerita, dan merancang hal-hal yang bisa dipakai sehari-hari.",
+          "family": "Nunito regular",
+          "license": "SIL OFL 1.1",
+          "source": "assets/fonts/ with OFL texts",
+          "fallback": "system-ui,sans-serif",
+          "size": "1.0625rem",
+          "leading": "1.65",
+          "tracking": "normal",
+          "measure": "47ch",
+          "mobile": "Fluid reflow, no fixed copy height or clipping."
+        },
+        {
+          "id": "navigation",
+          "purpose": "navigation for readable story and controls",
+          "example": "Jelajahi karya",
+          "family": "Nunito bold",
+          "license": "SIL OFL 1.1",
+          "source": "assets/fonts/ with OFL texts",
+          "fallback": "system-ui,sans-serif",
+          "size": "1rem",
+          "leading": "1.35",
+          "tracking": "normal",
+          "measure": "auto",
+          "mobile": "Fluid reflow, no fixed copy height or clipping."
+        }
+      ],
+      "comparison": {
+        "status": "observed",
+        "notes": "R8 used Georgia and Arial with repeated editorial section anatomy. New specimen emphasizes sequential narrative."
+      }
+    }
   },
   "voice": {
     "spec": "TONE_OF_VOICE.md",
-    "language": "en",
+    "language": "id",
     "tone": "professional-conversational",
-    "audience": "Prospective clients and design reviewers",
-    "pronouns": "First person only within clearly labelled fictional profile; neutral technical explanations elsewhere.",
-    "rationale": "Concrete short sentences and restrained personal observations make work understandable.",
-    "source": "Fictional editorial proposal from the user's portfolio brief and existing concept.",
+    "audience": "Prospective Lazarus Dev portfolio clients and illustration/design reviewers",
+    "pronouns": "Aku/kamu in explicitly fictional persona, neutral for portfolio labels.",
+    "rationale": "Concrete everyday observation rather than marketing hype.",
+    "source": "Base index.html and user-authorized fictional editorial proposal.",
     "evidenceIds": [
       "F1",
       "F2"
     ],
     "preferred": [
-      "observation",
-      "evidence",
-      "decision",
-      "sample"
+      "karya",
+      "coretan",
+      "cerita"
     ],
     "avoid": [
-      "revolutionary",
-      "unlock",
-      "world-class",
-      "trusted by"
+      "terpercaya",
+      "terbaik",
+      "revolusioner"
     ],
     "samples": [
       {
         "id": "opening",
-        "text": "I design interfaces for things that are difficult to read."
+        "copy": "Hal-hal kecil, dibuat dengan hati."
       },
       {
         "id": "evidence",
-        "text": "A forecast, a map, a decision. I’m drawn to the space between knowing something and knowing what to do about it."
+        "copy": "Pasar Pagi, Ruang Tumbuh, Jalan Kecil."
       },
       {
         "id": "action",
-        "text": "Read the case study"
+        "copy": "Jelajahi karya"
       }
     ],
     "approval": "editorial-draft"
   },
   "mobile": {
     "spec": "MOBILE_VISUAL_QA.md",
-    "readingOrder": "Profile copy, separate portrait, work introduction, each study with its inline figure, sample decision, feedback, colophon.",
-    "illustrationPolicy": "Art sits in normal flow on narrow and short screens. Never cover copy. Portrait crops centrally.",
-    "motionFallback": "No JS and reduced motion use inline complete figures; desktop sticky enhancement only on large screens.",
+    "readingOrder": "Greeting, observation, workshop, work gallery, closing; copy and art adjacent.",
+    "illustrationPolicy": "Art in distinct clipped figure; focal area retained. Work image and caption always together.",
+    "motionFallback": "Normal static compositions, no scroll hijacking, no JS dependency.",
     "riskAreas": [
-      "Hero title wrapping",
-      "Sticky panel and chapter visibility",
-      "Verdict controls and figure labels",
-      "Portrait loading failure"
+      "Headline wrapping at 320px",
+      "Art transform clipping",
+      "Project details expansion",
+      "Navigation wrapping",
+      "Landscape short height"
     ],
     "sections": [
-      "intro",
+      "home",
+      "about",
+      "process",
       "work",
-      "method",
-      "experiment",
-      "feedback",
       "contact"
     ]
   },
   "qa": {
     "commit": "",
-    "environment": "Color revision: pending browser inspection",
+    "environment": "",
     "screenshots": [],
     "mobileInspections": [],
     "checks": [],
     "reviews": [],
     "independentReview": {
       "status": "not-tested",
-      "notes": "No independent review yet."
+      "notes": ""
     }
   }
 }

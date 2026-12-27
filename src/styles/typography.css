@@ -1,0 +1,13 @@
+h1,h2,h3{font-family:var(--font-display);font-weight:700;letter-spacing:-.04em;overflow-wrap:normal}
+h1{font-size:clamp(2.8rem,6.4vw,6.5rem);line-height:.96;letter-spacing:-.05em}
+h2{font-size:clamp(2.1rem,4.2vw,4.5rem);line-height:1.03}
+h3{font-size:clamp(1.65rem,2.65vw,2.75rem);line-height:1.09}
+h1 em,h2 em{font-weight:400;color:var(--rust)}
+.chapter-copy p{max-width:47ch}
+.intro-label{font-weight:700;font-size:.95rem;margin-bottom:1.15rem}
+.lead{font-size:clamp(1.0625rem,1.4vw,1.25rem)}
+.demo-note{font-size:.88rem;font-weight:700;color:#365345}
+.button{display:inline-flex;align-items:center;justify-content:space-between;gap:1.2rem;width:fit-content;max-width:100%;min-height:3.25rem;padding:.7rem 1.1rem;border:1px solid var(--pine);background:var(--pine);color:var(--light);text-decoration:none;font-weight:700;border-radius:.35rem;line-height:1.35;transition:background .2s,color .2s}
+.button:hover{background:var(--ochre);color:var(--pine)}
+.button span{font-size:1.3em;flex:none}
+.category{font-size:.875rem;line-height:1.5;font-weight:700;color:#4b5b4f}

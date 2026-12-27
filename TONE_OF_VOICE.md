@@ -1,1 +1,2 @@
-Indonesian first person for a clearly fictional portfolio. Warm, concrete, professional; no unverified credentials or client outcomes. Pipit is a visual companion, not the professional subject. Photo attribution is explicit.
+# Nara — editorial draft
+Indonesian, friendly and concrete. Nara is clearly labelled a fictional example, not attributed to a real person. Aku/kamu for the illustrative persona; neutral labels for portfolio concepts and design notes. Prefer everyday observations and specific artifacts; avoid marketing exaggeration, invented clients, or unverifiable performance. Opening: Hal-hal kecil, dibuat dengan hati. Evidence: Pasar Pagi, Ruang Tumbuh, Jalan Kecil. Action: Jelajahi karya. Real business CTA links to Lazarus Dev, not fictional Nara contact.

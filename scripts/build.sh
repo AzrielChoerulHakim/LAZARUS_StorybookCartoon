@@ -2,10 +2,11 @@
 # Shared static output for Vercel and GitHub Pages.
 set -eu
 cd "$(dirname "$0")/.."
-mkdir -p public/assets
+rm -rf public
+mkdir -p public
 cp index.html style.css app.js public/
-cp assets/*.svg public/assets/
+cp -R assets src public/
 touch public/.nojekyll
-for file in index.html style.css app.js assets/landscape.svg assets/studio.svg assets/farewell.svg assets/pasar.svg assets/tumbuh.svg assets/jalan.svg assets/pipit.svg assets/paper.svg assets/verge.svg; do
+for file in index.html style.css app.js src/core/scroll-engine.js src/styles/world.css assets/world/morning.webp assets/world/journey.webp assets/world/workshop.webp assets/world/twilight.webp assets/pasar.svg assets/tumbuh.svg assets/jalan.svg assets/pipit.svg; do
   test -s "public/$file" || { echo "Missing public/$file" >&2; exit 1; }
 done

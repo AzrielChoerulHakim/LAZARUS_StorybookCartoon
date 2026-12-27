@@ -1,0 +1,16 @@
+@font-face{font-family:Fraunces;src:url("../../assets/fonts/fraunces-bold.ttf") format("truetype");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:Fraunces;src:url("../../assets/fonts/fraunces-italic.ttf") format("truetype");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:Nunito;src:url("../../assets/fonts/nunito-regular.ttf") format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:Nunito;src:url("../../assets/fonts/nunito-bold.ttf") format("truetype");font-weight:700;font-display:swap}
+:root{--paper:#e2e9cc;--pale:#f1f0dc;--pine:#183d33;--pine-deep:#16382e;--ink:#183d33;--rust:#963d23;--ochre:#fbca76;--night:#233c53;--light:#f8f3db;--rule:#a9b49b;--font-display:Fraunces,Georgia,serif;--font-body:Nunito,system-ui,sans-serif;--gutter:clamp(1.25rem,5vw,5.5rem);--max:1440px;--bird-size:clamp(4.4rem,8vw,7.2rem)}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-padding-top:5.5rem}
+body{margin:0;color:var(--ink);background:var(--paper);font-family:var(--font-body);font-size:1.0625rem;line-height:1.65}
+img{display:block;max-width:100%;height:auto}
+figure,p,h1,h2,h3,ol{margin:0}
+a{color:inherit;text-underline-offset:.24em}
+a:focus-visible,summary:focus-visible{outline:3px solid #c74e28;outline-offset:5px}
+.skip{position:absolute;top:.5rem;left:.5rem;z-index:100;background:var(--light);padding:.75rem;transform:translateY(-150%)}
+.skip:focus{transform:none}
+#main:focus{outline:none}
+::selection{background:var(--ochre);color:var(--pine)}

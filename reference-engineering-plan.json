@@ -2,18 +2,18 @@
   "schemaVersion": 1,
   "project": {
     "name": "Storybook Kartun",
-    "audience": "Portfolio visitors",
-    "goal": "Understand Nara's example work",
+    "audience": "Prospective Lazarus Dev portfolio clients and illustration/design reviewers",
+    "goal": "Review original portfolio artifacts via illustrated narrative.",
     "readerJobs": [
       "review-portfolio"
     ],
-    "constraints": "No copied brand assets or interaction code"
+    "constraints": "No reproduction of third-party visual assets, code or interfaces."
   },
   "evidence": [
     {
-      "id": "R6",
-      "claim": "Existing storybook landscape and work illustrations are authored assets in this repository.",
-      "source": "index.html and assets/*.svg",
+      "id": "F2",
+      "claim": "Three authored fictional concepts: Pasar Pagi, Ruang Tumbuh, Jalan Kecil.",
+      "source": "Base index.html and assets/pasar.svg, tumbuh.svg, jalan.svg",
       "status": "verified",
       "tags": [
         "verified-artifact"
@@ -21,16 +21,16 @@
     }
   ],
   "selections": [],
-  "noMechanismReason": "Reference is art direction, not an interaction mechanism. Native document flow and a finite decorative blink suffice.",
+  "noMechanismReason": "Visual references are narrative art direction only; scroll director owns both selected native mechanisms and the reference budget is not double-counted.",
   "rejectedAlternatives": [
     {
       "mechanismId": "meaningful-media-reveal",
-      "reason": "The storybook opening needs visible illustrations without staged media reveal."
+      "reason": "Do not hide artifacts or force their appearance during scrolling."
     }
   ],
   "qa": {
     "reviewedCommit": "",
-    "environment": "Not yet browser-reviewed",
+    "environment": "",
     "checks": []
   }
 }
