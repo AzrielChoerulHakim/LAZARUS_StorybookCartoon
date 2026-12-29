@@ -208,14 +208,67 @@
     "authorization": "Local branch only"
   },
   "qa": {
-    "commit": "",
-    "environment": "Local Node 24, Python 3.12, source checks; actual Chromium binary absent.",
-    "checks": [],
+    "commit": "194fd83f43aa8f9c522057edd530fbf8121777eb",
+    "environment": "Chromium headless Linux, Playwright, local static build of 194fd83f43aa8f9c522057edd530fbf8121777eb",
     "limitations": [
-      "Independent review unavailable; self-verification only.",
-      "Browser executable absent; CDN download rejected HTTP 403; cloud browser localhost inaccessible HTTP 401.",
-      "Formal render, mobile, accessibility, anti-generic and release gates not complete; existing CI browser regression configured but unobserved.",
-      "Local review only. No publication."
+      "Chromium emulation only, self-review. No production change or field metrics.",
+      "No independent reviewer available."
+    ],
+    "checks": [
+      {
+        "id": "scope-diff",
+        "status": "pass",
+        "notes": "Reviewed source diff against d67c0a3, no unrelated repository edits.",
+        "evidence": "qa/r10/results.md"
+      },
+      {
+        "id": "project-checks",
+        "status": "pass",
+        "notes": "Build, local assets and four core tests passed.",
+        "evidence": "qa/r10/results.md"
+      },
+      {
+        "id": "acceptance-review",
+        "status": "pass",
+        "notes": "Verified five chapters, three works and logo-only mascot.",
+        "evidence": "qa/r10/results.md"
+      },
+      {
+        "id": "focused-regression",
+        "status": "pass",
+        "notes": "Tested logo placement, reverse scroll and restored section links.",
+        "evidence": "qa/r10/results.md"
+      },
+      {
+        "id": "rendered-desktop-mobile",
+        "status": "pass",
+        "notes": "Checked six widths and short landscape in Chromium.",
+        "evidence": "qa/r10/results.md"
+      },
+      {
+        "id": "accessibility",
+        "status": "pass",
+        "notes": "Axe, keyboard, fallback and spacing checks. No claim of full WCAG certification.",
+        "evidence": "qa/r10/results.md"
+      },
+      {
+        "id": "anti-generic",
+        "status": "pass",
+        "notes": "Compared before and after desktop and narrow compositions.",
+        "evidence": "qa/anti-generic.json"
+      },
+      {
+        "id": "core-flow",
+        "status": "pass",
+        "notes": "Chapter links, design disclosures and skip link tested.",
+        "evidence": "qa/r10/results.md"
+      },
+      {
+        "id": "motion-fallback",
+        "status": "pass",
+        "notes": "Reduced motion and JS-disabled content tested.",
+        "evidence": "qa/r10/results.md"
+      }
     ]
   },
   "engineering": {
@@ -239,12 +292,45 @@
     "regression": {
       "mode": "existing-regression",
       "reason": "Replace obsolete structure-specific assertions with preserved content, anchors, details, build and interaction regressions.",
-      "evidence": "qa/static-checks.log"
+      "evidence": "qa/r10/results.md"
     },
-    "commands": [],
+    "commands": [
+      {
+        "command": "sh scripts/build.sh",
+        "commit": "194fd83f43aa8f9c522057edd530fbf8121777eb",
+        "environment": "Chromium headless Linux, Playwright, local static build of 194fd83f43aa8f9c522057edd530fbf8121777eb",
+        "outcome": "pass",
+        "exitCode": 0,
+        "evidence": "qa/r10/results.md"
+      },
+      {
+        "command": "python tests/assets.py public",
+        "commit": "194fd83f43aa8f9c522057edd530fbf8121777eb",
+        "environment": "Chromium headless Linux, Playwright, local static build of 194fd83f43aa8f9c522057edd530fbf8121777eb",
+        "outcome": "pass",
+        "exitCode": 0,
+        "evidence": "qa/r10/results.md"
+      },
+      {
+        "command": "node --test tests/core.mjs",
+        "commit": "194fd83f43aa8f9c522057edd530fbf8121777eb",
+        "environment": "Chromium headless Linux, Playwright, local static build of 194fd83f43aa8f9c522057edd530fbf8121777eb",
+        "outcome": "pass",
+        "exitCode": 0,
+        "evidence": "qa/r10/results.md"
+      },
+      {
+        "command": "node tests/browser.mjs",
+        "commit": "194fd83f43aa8f9c522057edd530fbf8121777eb",
+        "environment": "Chromium headless Linux, Playwright, local static build of 194fd83f43aa8f9c522057edd530fbf8121777eb",
+        "outcome": "pass",
+        "exitCode": 0,
+        "evidence": "qa/r10/results.md"
+      }
+    ],
     "security": {
       "notes": "Static content with no secrets, server state, new external scripts or user input. All fonts and illustrations local; outgoing links preserve owner-approved routes. Full security scan not performed.",
-      "evidence": "qa/QA_STATUS.md"
+      "evidence": "qa/r10/results.md"
     },
     "deployment": null
   },
@@ -323,7 +409,36 @@
         "basis": "Read specialist and canonical pinned Design OS docs."
       }
     ],
-    "handoffs": [],
-    "review": null
+    "handoffs": [
+      {
+        "fromRole": "engineering",
+        "toRole": "verification",
+        "attempt": 1,
+        "commit": "194fd83f43aa8f9c522057edd530fbf8121777eb",
+        "status": "ready",
+        "checkIds": [
+          "project-checks",
+          "core-flow"
+        ],
+        "notes": "Single operator. Verified the local archive against the source hash."
+      }
+    ],
+    "review": {
+      "status": "pass",
+      "commit": "194fd83f43aa8f9c522057edd530fbf8121777eb",
+      "independence": "self",
+      "notes": "Self-review of chapter composition and navigation with Chromium and axe.",
+      "checkIds": [
+        "scope-diff",
+        "project-checks",
+        "acceptance-review",
+        "focused-regression",
+        "rendered-desktop-mobile",
+        "accessibility",
+        "anti-generic",
+        "core-flow",
+        "motion-fallback"
+      ]
+    }
   }
 }

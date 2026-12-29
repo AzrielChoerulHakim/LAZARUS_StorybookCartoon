@@ -75,8 +75,129 @@
     }
   ],
   "qa": {
-    "reviewedCommit": "",
-    "environment": "",
-    "checks": []
+    "reviewedCommit": "194fd83f43aa8f9c522057edd530fbf8121777eb",
+    "environment": "Chromium headless Linux, Playwright, local static build of 194fd83f43aa8f9c522057edd530fbf8121777eb",
+    "checks": [
+      {
+        "id": "keyboard",
+        "status": "pass",
+        "notes": "Tab and Enter activated the skip link.",
+        "evidencePath": "qa/r10/results.md"
+      },
+      {
+        "id": "reduced-motion",
+        "status": "pass",
+        "notes": "Scene offsets stay at zero for reduced motion.",
+        "evidencePath": "qa/r10/results.md"
+      },
+      {
+        "id": "no-js-content",
+        "status": "pass",
+        "notes": "Native links and disclosures work with JS disabled.",
+        "evidencePath": "qa/r10/results.md"
+      },
+      {
+        "id": "mobile-320",
+        "status": "pass",
+        "notes": "320px stacks all three process steps.",
+        "evidencePath": "qa/r10/results.md"
+      },
+      {
+        "id": "mobile-390",
+        "status": "pass",
+        "notes": "390px fits artwork and expanded notes.",
+        "evidencePath": "qa/r10/results.md"
+      },
+      {
+        "id": "short-height",
+        "status": "pass",
+        "notes": "844 by 390 uses nonsticky navigation.",
+        "evidencePath": "qa/r10/results.md"
+      },
+      {
+        "id": "reverse-scroll",
+        "status": "pass",
+        "notes": "Home after End restores #home.",
+        "evidencePath": "qa/r10/results.md"
+      },
+      {
+        "id": "touch",
+        "status": "pass",
+        "notes": "Karya tap selected the portfolio.",
+        "evidencePath": "qa/r10/results.md"
+      },
+      {
+        "id": "scroll-escape",
+        "status": "pass",
+        "notes": "Native End reached the final scene.",
+        "evidencePath": "qa/r10/results.md"
+      },
+      {
+        "id": "semantic-reading-order",
+        "status": "pass",
+        "notes": "DOM retains introduction through contact.",
+        "evidencePath": "qa/r10/results.md"
+      },
+      {
+        "id": "performance",
+        "status": "pass",
+        "notes": "Lighthouse lab run recorded, CLS zero in preliminary run. No field pass claimed.",
+        "evidencePath": "qa/r10/results.md"
+      },
+      {
+        "id": "text-contrast",
+        "status": "pass",
+        "notes": "Axe reported no text contrast violations.",
+        "evidencePath": "qa/r10/results.md"
+      },
+      {
+        "id": "image-license",
+        "status": "pass",
+        "notes": "Derivative WebP sizes use existing project art only.",
+        "evidencePath": "qa/r10/results.md"
+      },
+      {
+        "id": "low-power",
+        "status": "pass",
+        "notes": "Fourfold CPU slowdown emulation preserved chapter navigation.",
+        "evidencePath": "qa/r10/results.md"
+      },
+      {
+        "id": "resize",
+        "status": "pass",
+        "notes": "1440 to 390 reflow kept the About link reachable.",
+        "evidencePath": "qa/r10/results.md"
+      },
+      {
+        "id": "anchor-deeplink",
+        "status": "pass",
+        "notes": "Direct process fragment landed below navigation.",
+        "evidencePath": "qa/r10/results.md"
+      },
+      {
+        "id": "hash-history",
+        "status": "pass",
+        "notes": "Browser Back returned from work to process.",
+        "evidencePath": "qa/r10/results.md"
+      },
+      {
+        "id": "active-state",
+        "status": "pass",
+        "notes": "aria-current tracked all tested chapters.",
+        "evidencePath": "qa/r10/results.md"
+      },
+      {
+        "id": "sticky-header",
+        "status": "pass",
+        "notes": "85px header cleared by process at 87.78px.",
+        "evidencePath": "qa/r10/results.md"
+      },
+      {
+        "id": "source-rights",
+        "status": "pass",
+        "notes": "Local illustrations and OFL fonts preserved.",
+        "evidencePath": "qa/r10/results.md"
+      }
+    ]
   }
 }

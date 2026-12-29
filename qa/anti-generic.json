@@ -1,0 +1,557 @@
+{
+  "schemaVersion": 1,
+  "project": "AzrielChoerulHakim/LAZARUS_StorybookCartoon",
+  "commit": "194fd83f43aa8f9c522057edd530fbf8121777eb",
+  "scope": "R10 refinement of five story chapters",
+  "reviewer": "root self-review",
+  "environment": "Chromium headless Linux, Playwright, local static build of 194fd83f43aa8f9c522057edd530fbf8121777eb",
+  "comparison": {
+    "status": "observed",
+    "notes": "R9 showed a repeated bird obscuring the road and bridge, plus three right-hand illustrations. R10 alternates the bridge and clears the path."
+  },
+  "screenshots": [
+    {
+      "width": 320,
+      "height": 568,
+      "path": "qa/r10/320-normal-scroll.jpg",
+      "state": "normal-scroll",
+      "surface": "page"
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "path": "qa/r10/320-home.jpg",
+      "state": "home",
+      "surface": "home"
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "path": "qa/r10/320-about.jpg",
+      "state": "about",
+      "surface": "about"
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "path": "qa/r10/320-process.jpg",
+      "state": "process",
+      "surface": "process"
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "path": "qa/r10/320-work.jpg",
+      "state": "work",
+      "surface": "work"
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "path": "qa/r10/320-contact.jpg",
+      "state": "contact",
+      "surface": "contact"
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "path": "qa/r10/320-navigation-touch.jpg",
+      "state": "navigation-touch",
+      "surface": "page"
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "path": "qa/r10/320-long-content.jpg",
+      "state": "long-content",
+      "surface": "page"
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "path": "qa/r10/320-motion-stability.jpg",
+      "state": "motion-stability",
+      "surface": "home"
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "path": "qa/r10/320-reduced-motion.jpg",
+      "state": "reduced-motion",
+      "surface": "page"
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "path": "qa/r10/320-text-resize.jpg",
+      "state": "text-resize",
+      "surface": "page"
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "path": "qa/r10/320-spacing-override.jpg",
+      "state": "spacing-override",
+      "surface": "page"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "path": "qa/r10/390-normal-scroll.jpg",
+      "state": "normal-scroll",
+      "surface": "page"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "path": "qa/r10/390-home.jpg",
+      "state": "home",
+      "surface": "home"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "path": "qa/r10/390-about.jpg",
+      "state": "about",
+      "surface": "about"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "path": "qa/r10/390-process.jpg",
+      "state": "process",
+      "surface": "process"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "path": "qa/r10/390-work.jpg",
+      "state": "work",
+      "surface": "work"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "path": "qa/r10/390-contact.jpg",
+      "state": "contact",
+      "surface": "contact"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "path": "qa/r10/390-navigation-touch.jpg",
+      "state": "navigation-touch",
+      "surface": "page"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "path": "qa/r10/390-long-content.jpg",
+      "state": "long-content",
+      "surface": "page"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "path": "qa/r10/390-motion-stability.jpg",
+      "state": "motion-stability",
+      "surface": "home"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "path": "qa/r10/390-reduced-motion.jpg",
+      "state": "reduced-motion",
+      "surface": "page"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "path": "qa/r10/390-text-resize.jpg",
+      "state": "text-resize",
+      "surface": "page"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "path": "qa/r10/390-spacing-override.jpg",
+      "state": "spacing-override",
+      "surface": "page"
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "path": "qa/r10/844-landscape.jpg",
+      "state": "landscape",
+      "surface": "page"
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "path": "qa/r10/1440-normal-scroll.jpg",
+      "state": "normal-scroll",
+      "surface": "page"
+    },
+    {
+      "width": 640,
+      "height": 800,
+      "path": "qa/r10/640-normal-scroll.jpg",
+      "state": "normal-scroll",
+      "surface": "page"
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "path": "qa/r10/768-normal-scroll.jpg",
+      "state": "normal-scroll",
+      "surface": "page"
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "path": "qa/r10/1024-normal-scroll.jpg",
+      "state": "normal-scroll",
+      "surface": "page"
+    }
+  ],
+  "dimensions": [
+    {
+      "id": "identity",
+      "status": "pass",
+      "element": "home",
+      "observation": "Nara’s road leads to her studio.",
+      "rationale": "A swapped brand would lose the opening and closing journey.",
+      "action": "Retain the inspected R10 composition.",
+      "screenshots": [
+        "qa/r10/320-home.jpg",
+        "qa/r10/1440-normal-scroll.jpg"
+      ]
+    },
+    {
+      "id": "structure",
+      "status": "pass",
+      "element": "about",
+      "observation": "The bridge switches sides on desktop.",
+      "rationale": "Alternating the spread breaks the repeated split even without colour.",
+      "action": "Retain the inspected R10 composition.",
+      "screenshots": [
+        "qa/r10/320-about.jpg",
+        "qa/r10/1440-normal-scroll.jpg"
+      ]
+    },
+    {
+      "id": "palette",
+      "status": "pass",
+      "element": "contact",
+      "observation": "Pine leads into dark blue at dusk.",
+      "rationale": "Keep the original day to evening palette.",
+      "action": "Retain the inspected R10 composition.",
+      "screenshots": [
+        "qa/r10/320-contact.jpg",
+        "qa/r10/1440-normal-scroll.jpg"
+      ]
+    },
+    {
+      "id": "purpose-noise",
+      "status": "pass",
+      "element": "home",
+      "observation": "No bird discs or unsupported arrow glyphs remain.",
+      "rationale": "The road and action label read directly.",
+      "action": "Retain the inspected R10 composition.",
+      "screenshots": [
+        "qa/r10/320-home.jpg",
+        "qa/r10/1440-normal-scroll.jpg"
+      ]
+    },
+    {
+      "id": "typography",
+      "status": "pass",
+      "element": "home",
+      "observation": "The first phrase fits together at 1440.",
+      "rationale": "Balanced italic continuation preserves the Fraunces voice.",
+      "action": "Retain the inspected R10 composition.",
+      "screenshots": [
+        "qa/r10/320-home.jpg",
+        "qa/r10/1440-normal-scroll.jpg"
+      ]
+    },
+    {
+      "id": "svg-illustration",
+      "status": "pass",
+      "element": "work",
+      "observation": "The poster leads, followed by the site and open book.",
+      "rationale": "The real SVG subjects set the proportions.",
+      "action": "Retain the inspected R10 composition.",
+      "screenshots": [
+        "qa/r10/320-work.jpg",
+        "qa/r10/1440-normal-scroll.jpg"
+      ]
+    },
+    {
+      "id": "asset-rights",
+      "status": "pass",
+      "element": "work",
+      "observation": "Existing repository art and locally licensed OFL fonts only.",
+      "rationale": "WOFF2 and smaller scene copies derive from the same originals. No external art imported.",
+      "action": "Retain the inspected R10 composition.",
+      "screenshots": [
+        "qa/r10/320-work.jpg",
+        "qa/r10/1440-normal-scroll.jpg"
+      ]
+    },
+    {
+      "id": "motion",
+      "status": "pass",
+      "element": "process",
+      "observation": "Only the image shifts on taller desktops.",
+      "rationale": "Static touch and reduced motion keep the desk still.",
+      "action": "Retain the inspected R10 composition.",
+      "screenshots": [
+        "qa/r10/320-process.jpg",
+        "qa/r10/1440-normal-scroll.jpg"
+      ]
+    },
+    {
+      "id": "cohesion",
+      "status": "pass",
+      "element": "contact",
+      "observation": "The path returns at dusk.",
+      "rationale": "Morning and evening frame a single studio visit.",
+      "action": "Retain the inspected R10 composition.",
+      "screenshots": [
+        "qa/r10/320-contact.jpg",
+        "qa/r10/1440-normal-scroll.jpg"
+      ]
+    },
+    {
+      "id": "usability",
+      "status": "pass",
+      "element": "work",
+      "observation": "Three native disclosures have project-specific accessible names.",
+      "rationale": "A reader can distinguish each note.",
+      "action": "Retain the inspected R10 composition.",
+      "screenshots": [
+        "qa/r10/320-work.jpg",
+        "qa/r10/1440-normal-scroll.jpg"
+      ]
+    },
+    {
+      "id": "voice",
+      "status": "pass",
+      "element": "about",
+      "observation": "Pipit is identified as the logo bird.",
+      "rationale": "The biography no longer promises a travelling character.",
+      "action": "Retain the inspected R10 composition.",
+      "screenshots": [
+        "qa/r10/320-about.jpg",
+        "qa/r10/1440-normal-scroll.jpg"
+      ]
+    },
+    {
+      "id": "mobile",
+      "status": "pass",
+      "element": "process",
+      "observation": "At 320 the steps stack above the desk.",
+      "rationale": "This frees the narrow column for full-length descriptions.",
+      "action": "Retain the inspected R10 composition.",
+      "screenshots": [
+        "qa/r10/320-process.jpg",
+        "qa/r10/1440-normal-scroll.jpg"
+      ]
+    }
+  ],
+  "mobile": {
+    "schemaVersion": 1,
+    "device": {
+      "mode": "emulated",
+      "details": "Chromium headless Linux, Playwright, local static build of 194fd83f43aa8f9c522057edd530fbf8121777eb",
+      "limitations": "No physical phones, VoiceOver or Safari"
+    },
+    "sections": [
+      "home",
+      "about",
+      "process",
+      "work",
+      "contact"
+    ],
+    "inspections": [
+      {
+        "width": 320,
+        "status": "pass",
+        "path": "qa/r10/320-home.jpg",
+        "notes": "Sun and studio frame the road below the CTA. No overlay.",
+        "section": "home"
+      },
+      {
+        "width": 320,
+        "status": "pass",
+        "path": "qa/r10/320-about.jpg",
+        "notes": "Portrait arch keeps bridge entrance visible beneath the short bio.",
+        "section": "about"
+      },
+      {
+        "width": 320,
+        "status": "pass",
+        "path": "qa/r10/320-process.jpg",
+        "notes": "Steps remain before the studio scene and contrast against pine.",
+        "section": "process"
+      },
+      {
+        "width": 320,
+        "status": "pass",
+        "path": "qa/r10/320-work.jpg",
+        "notes": "Poster precedes web and book. Each note opens in flow.",
+        "section": "work"
+      },
+      {
+        "width": 320,
+        "status": "pass",
+        "path": "qa/r10/320-contact.jpg",
+        "notes": "Light action sits above the dusk illustration.",
+        "section": "contact"
+      },
+      {
+        "width": 390,
+        "status": "pass",
+        "path": "qa/r10/390-home.jpg",
+        "notes": "Sun and studio frame the road below the CTA. No overlay.",
+        "section": "home"
+      },
+      {
+        "width": 390,
+        "status": "pass",
+        "path": "qa/r10/390-about.jpg",
+        "notes": "Portrait arch keeps bridge entrance visible beneath the short bio.",
+        "section": "about"
+      },
+      {
+        "width": 390,
+        "status": "pass",
+        "path": "qa/r10/390-process.jpg",
+        "notes": "Steps remain before the studio scene and contrast against pine.",
+        "section": "process"
+      },
+      {
+        "width": 390,
+        "status": "pass",
+        "path": "qa/r10/390-work.jpg",
+        "notes": "Poster precedes web and book. Each note opens in flow.",
+        "section": "work"
+      },
+      {
+        "width": 390,
+        "status": "pass",
+        "path": "qa/r10/390-contact.jpg",
+        "notes": "Light action sits above the dusk illustration.",
+        "section": "contact"
+      }
+    ],
+    "states": [
+      {
+        "width": 320,
+        "status": "pass",
+        "path": "qa/r10/320-normal-scroll.jpg",
+        "notes": "All five chapters appear in native reading order.",
+        "id": "normal-scroll"
+      },
+      {
+        "width": 320,
+        "status": "pass",
+        "path": "qa/r10/320-navigation-touch.jpg",
+        "notes": "Tap on Karya reached #work with current location set.",
+        "id": "navigation-touch"
+      },
+      {
+        "width": 320,
+        "status": "pass",
+        "path": "qa/r10/320-long-content.jpg",
+        "notes": "All three design notes expand in document flow.",
+        "id": "long-content"
+      },
+      {
+        "width": 320,
+        "status": "pass",
+        "path": "qa/r10/320-motion-stability.jpg",
+        "notes": "Reverse to top restored the opening chapter with stable artwork.",
+        "id": "motion-stability"
+      },
+      {
+        "width": 320,
+        "status": "pass",
+        "path": "qa/r10/320-reduced-motion.jpg",
+        "notes": "Static scenes retain titles and project access.",
+        "id": "reduced-motion"
+      },
+      {
+        "width": 320,
+        "status": "pass",
+        "path": "qa/r10/320-text-resize.jpg",
+        "notes": "At double root size the copy reflows without horizontal overflow.",
+        "id": "text-resize"
+      },
+      {
+        "width": 320,
+        "status": "pass",
+        "path": "qa/r10/320-spacing-override.jpg",
+        "notes": "Increased word, character, line and paragraph spacing fits viewport.",
+        "id": "spacing-override"
+      },
+      {
+        "width": 390,
+        "status": "pass",
+        "path": "qa/r10/390-normal-scroll.jpg",
+        "notes": "All five chapters appear in native reading order.",
+        "id": "normal-scroll"
+      },
+      {
+        "width": 390,
+        "status": "pass",
+        "path": "qa/r10/390-navigation-touch.jpg",
+        "notes": "Tap on Karya reached #work with current location set.",
+        "id": "navigation-touch"
+      },
+      {
+        "width": 390,
+        "status": "pass",
+        "path": "qa/r10/390-long-content.jpg",
+        "notes": "All three design notes expand in document flow.",
+        "id": "long-content"
+      },
+      {
+        "width": 390,
+        "status": "pass",
+        "path": "qa/r10/390-motion-stability.jpg",
+        "notes": "Reverse to top restored the opening chapter with stable artwork.",
+        "id": "motion-stability"
+      },
+      {
+        "width": 390,
+        "status": "pass",
+        "path": "qa/r10/390-reduced-motion.jpg",
+        "notes": "Static scenes retain titles and project access.",
+        "id": "reduced-motion"
+      },
+      {
+        "width": 390,
+        "status": "pass",
+        "path": "qa/r10/390-text-resize.jpg",
+        "notes": "At double root size the copy reflows without horizontal overflow.",
+        "id": "text-resize"
+      },
+      {
+        "width": 390,
+        "status": "pass",
+        "path": "qa/r10/390-spacing-override.jpg",
+        "notes": "Increased word, character, line and paragraph spacing fits viewport.",
+        "id": "spacing-override"
+      },
+      {
+        "width": 844,
+        "status": "pass",
+        "path": "qa/r10/844-landscape.jpg",
+        "notes": "Short landscape header scrolls away, leaving artwork and text visible.",
+        "id": "landscape"
+      }
+    ]
+  }
+}

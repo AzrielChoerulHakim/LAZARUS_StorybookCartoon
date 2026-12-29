@@ -29,8 +29,63 @@
     }
   ],
   "qa": {
-    "reviewedCommit": "",
-    "environment": "",
-    "checks": []
+    "reviewedCommit": "194fd83f43aa8f9c522057edd530fbf8121777eb",
+    "environment": "Chromium headless Linux, Playwright, local static build of 194fd83f43aa8f9c522057edd530fbf8121777eb",
+    "checks": [
+      {
+        "id": "data-authenticity",
+        "status": "pass",
+        "notes": "Nara and three projects remain labelled as fictional.",
+        "evidencePath": "qa/r10/results.md"
+      },
+      {
+        "id": "source-rights",
+        "status": "pass",
+        "notes": "Local illustrations and OFL fonts preserved.",
+        "evidencePath": "qa/r10/results.md"
+      },
+      {
+        "id": "non-imitation",
+        "status": "pass",
+        "notes": "No third-party layout or visual assets adopted.",
+        "evidencePath": "qa/r10/results.md"
+      },
+      {
+        "id": "keyboard",
+        "status": "pass",
+        "notes": "Tab and Enter activated the skip link.",
+        "evidencePath": "qa/r10/results.md"
+      },
+      {
+        "id": "reduced-motion",
+        "status": "pass",
+        "notes": "Scene offsets stay at zero for reduced motion.",
+        "evidencePath": "qa/r10/results.md"
+      },
+      {
+        "id": "no-js-content",
+        "status": "pass",
+        "notes": "Native links and disclosures work with JS disabled.",
+        "evidencePath": "qa/r10/results.md"
+      },
+      {
+        "id": "mobile-320",
+        "status": "pass",
+        "notes": "320px stacks all three process steps.",
+        "evidencePath": "qa/r10/results.md"
+      },
+      {
+        "id": "mobile-390",
+        "status": "pass",
+        "notes": "390px fits artwork and expanded notes.",
+        "evidencePath": "qa/r10/results.md"
+      },
+      {
+        "id": "short-height",
+        "status": "pass",
+        "notes": "844 by 390 uses nonsticky navigation.",
+        "evidencePath": "qa/r10/results.md"
+      }
+    ]
   }
 }
