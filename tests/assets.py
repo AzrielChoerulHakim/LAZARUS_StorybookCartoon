@@ -24,8 +24,10 @@ for image in images:
     assert struct.unpack("<I", data[4:8])[0] + 8 == len(data)
     assert 1000 < len(data) < 600_000, (image, len(data))
     print("Valid WebP container:", image, len(data))
+for name in expected_world:
+    assert (root / "assets/small" / (name+".webp")).read_bytes()[8:12] == b"WEBP"
 for font in ("fraunces-bold", "fraunces-italic", "nunito-regular", "nunito-bold"):
-    assert (root / "assets/fonts" / (font + ".ttf")).read_bytes()[:4] == b"\x00\x01\x00\x00"
+    assert (root / "assets/fonts" / (font + ".woff2")).read_bytes()[:4] == b"wOF2"
 for family in ("fraunces","nunito"):
     assert "SIL OPEN FONT LICENSE" in (root / "assets/fonts" / (family+"-OFL.txt")).read_text()
 
@@ -63,8 +65,8 @@ parser.feed((root/"index.html").read_text(encoding="utf-8"))
 assert parser.chapter_ids == ["home","about","process","work","contact"]
 assert parser.project_count == 3
 assert all(x in parser.ids for x in parser.anchors), parser.anchors
-assert "https://lazarusdev.vercel.app/" in parser.links
-assert "https://lazarusdev.vercel.app/#desain" in parser.links
+assert "https://lazaruscorp.xyz/" in parser.links
+assert "https://lazaruscorp.xyz/#desain" in parser.links
 for css in [root/"style.css", *sorted((root/"src/styles").glob("*.css"))]:
     for ref in re.findall(r'url\(["\']?([^)"\']+)["\']?\)',css.read_text()):
         assert (css.parent/ref).resolve().is_file(), (css,ref)

@@ -7,6 +7,7 @@ export function createScrollEngine() {
   const links = [...document.querySelectorAll('.chapter-nav a[href^="#"]')];
   const scenes = [...document.querySelectorAll('[data-scene]')];
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  for (const scene of scenes) scene.setAttribute('data-moving', '');
   let pending = 0, active = '', destroyed = false;
   const render = () => {
     pending = 0;

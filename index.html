@@ -1,15 +1,19 @@
 <!doctype html>
-<html lang="id" data-release="storybook-living-r9-20261227">
+<html lang="id" data-release="storybook-r10">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#e2e9cc">
-  <meta name="description" content="Ikuti perjalanan Pipit melalui dunia ilustrasi Nara. Storybook Kartun, contoh portofolio interaktif dari Lazarus Dev.">
+  <meta name="description" content="Jelajahi tiga karya Nara, dari poster Pasar Pagi hingga buku bergambar Jalan Kecil. Storybook Kartun, contoh portofolio interaktif dari Lazarus Dev.">
   <title>Storybook Kartun — Nara</title>
+  <link rel="canonical" href="https://lazarus-storybook.vercel.app/">
   <link rel="icon" href="assets/pipit.svg" type="image/svg+xml">
-  <link rel="preload" href="assets/fonts/fraunces-bold.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="preload" href="assets/fonts/nunito-regular.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="style.css">
+  <link rel="preload" href="assets/fonts/fraunces-bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/nunito-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="src/styles/tokens.css">
+  <link rel="stylesheet" href="src/styles/typography.css">
+  <link rel="stylesheet" href="src/styles/world.css">
+  <link rel="stylesheet" href="src/styles/responsive.css">
   <script type="module" src="app.js"></script>
 </head>
 <body>
@@ -24,7 +28,7 @@
         <a href="#work">Karya</a>
         <a href="#contact">Kontak</a>
       </nav>
-      <a class="gallery" href="https://lazarusdev.vercel.app/#desain">Galeri Lazarus</a>
+      <a class="gallery" href="https://lazaruscorp.xyz/#desain">Galeri Lazarus</a>
     </div>
   </header>
   <main id="main" tabindex="-1">
@@ -33,16 +37,15 @@
         <p class="intro-label">Cerita dari meja gambar Nara</p>
         <h1 id="home-title">Hal-hal kecil,<br><em>dibuat dengan hati.</em></h1>
         <p class="lead">Halo, aku Nara. Aku menggambar, menyusun cerita, dan merancang hal-hal yang bisa dipakai sehari-hari.</p>
-        <a class="button" href="#work">Jelajahi karya <span aria-hidden="true">↘</span></a>
+        <a class="button" href="#work">Jelajahi karya</a>
         <p class="demo-note">Contoh portofolio fiktif · Storybook Kartun</p>
       </div>
       <figure class="scene-art hero-art" data-scene>
-        <img class="scene-image" src="assets/world/morning.webp" width="1440" height="960" fetchpriority="high" alt="Jalan berkelok di antara sawah, bunga dan perbukitan menuju sebuah studio kecil.">
-        <img class="bird" src="assets/pipit.svg" width="64" height="64" alt="" aria-hidden="true">
+        <img class="scene-image" src="assets/world/morning.webp" srcset="assets/small/morning.webp 768w, assets/world/morning.webp 1440w" sizes="(max-width: 760px) 100vw, (max-width: 1080px) 85vw, 60vw" width="1440" height="960" fetchpriority="high" alt="Jalan berkelok di antara sawah, bunga dan perbukitan menuju sebuah studio kecil.">
       </figure>
       <div class="chapter-foot">
-        <span>Ikuti Pipit dari jalan kecil ke meja gambar.</span>
-        <a href="#about">Mulai perjalanan <span aria-hidden="true">↓</span></a>
+        <span>Dari jalan kecil ke meja gambar.</span>
+        <a href="#about">Mulai perjalanan</a>
       </div>
     </section>
     <section id="about" class="chapter about" aria-labelledby="about-title">
@@ -50,12 +53,11 @@
         <div class="about-copy chapter-copy">
           <h2 id="about-title">Di balik setiap garis,<br><em>ada alasan.</em></h2>
           <p>Aku suka memperhatikan benda yang sering dilewatkan: bentuk daun, papan nama toko, halaman buku yang sudah kusut. Dari sana, biasanya muncul gagasan baru.</p>
-          <p>Bidang yang kugeluti adalah ilustrasi, identitas visual, desain web, dan editorial. Pipit, teman kecil yang kamu temui sepanjang halaman ini, menemani perjalanan dari sketsa sampai karya selesai.</p>
-          <span class="signature">Nara <span aria-hidden="true">✳</span></span>
+          <p>Bidang yang kugeluti adalah ilustrasi, identitas visual, desain web, dan editorial. Burung kecil di logoku bernama Pipit.</p>
+          <span class="signature">Nara</span>
         </div>
         <figure class="scene-art journey-art" data-scene>
-          <img class="scene-image" src="assets/world/journey.webp" width="1200" height="800" loading="lazy" decoding="async" alt="Jembatan kayu kecil di atas aliran air, dikelilingi pakis dan daun tropis.">
-          <img class="bird" src="assets/pipit.svg" width="64" height="64" alt="" aria-hidden="true">
+          <img class="scene-image" src="assets/world/journey.webp" srcset="assets/small/journey.webp 768w, assets/world/journey.webp 1200w" sizes="(max-width: 760px) 100vw, (max-width: 1080px) 85vw, 60vw" width="1200" height="800" loading="lazy" decoding="async" alt="Jembatan kayu kecil di atas aliran air, dikelilingi pakis dan daun tropis.">
         </figure>
       </div>
     </section>
@@ -71,8 +73,7 @@
           </ol>
         </div>
         <figure class="scene-art studio-art" data-scene>
-          <img class="scene-image" src="assets/world/workshop.webp" width="1440" height="960" loading="lazy" decoding="async" alt="Meja kerja dengan sketsa, cat, kuas dan cangkir; sawah terlihat melalui jendela studio.">
-          <img class="bird" src="assets/pipit.svg" width="64" height="64" alt="" aria-hidden="true">
+          <img class="scene-image" src="assets/world/workshop.webp" srcset="assets/small/workshop.webp 768w, assets/world/workshop.webp 1440w" sizes="(max-width: 760px) 100vw, (max-width: 1080px) 85vw, 60vw" width="1440" height="960" loading="lazy" decoding="async" alt="Meja kerja dengan sketsa, cat, kuas dan cangkir; sawah terlihat melalui jendela studio.">
         </figure>
       </div>
     </section>
@@ -80,20 +81,19 @@
       <div class="frame">
         <div class="work-intro">
           <div><h2 id="work-title">Tiga karya,<br><em>tiga cara melihat.</em></h2><p>Dari poster yang dibaca sambil lewat sampai buku yang dinikmati perlahan. Ketiganya merupakan konsep fiktif.</p></div>
-          <img class="work-bird" src="assets/pipit.svg" width="64" height="64" alt="" aria-hidden="true">
         </div>
         <div class="projects">
           <article class="project project-feature">
             <figure class="artifact poster"><img src="assets/pasar.svg" width="720" height="510" alt="Poster Pasar Pagi berwarna terakota dengan matahari dan bukit." loading="lazy" decoding="async"></figure>
-            <div class="project-copy"><p class="category">Identitas visual · Konsep</p><h3>Pasar Pagi</h3><p>Poster acara yang membawa suasana hangat kios-kios pagi ke dalam bentuk dan warna.</p><details><summary>Catatan desain</summary><p>Nama acara menjadi fokus. Bentuk matahari dan bukit memberi konteks, sementara kontras membantu judul terbaca dari jauh.</p></details></div>
+            <div class="project-copy"><p class="category">Identitas visual · Konsep</p><h3>Pasar Pagi</h3><p>Poster acara yang membawa suasana hangat kios-kios pagi ke dalam bentuk dan warna.</p><details><summary aria-label="Catatan desain Pasar Pagi">Catatan desain</summary><p>Nama acara menjadi fokus. Bentuk matahari dan bukit memberi konteks, sementara kontras membantu judul terbaca dari jauh.</p></details></div>
           </article>
           <article class="project project-web">
             <figure class="artifact plant"><img src="assets/tumbuh.svg" width="760" height="510" alt="Mockup website Ruang Tumbuh dengan katalog tanaman." loading="lazy" decoding="async"></figure>
-            <div class="project-copy"><p class="category">Desain web · Konsep</p><h3>Ruang Tumbuh</h3><p>Rancangan toko tanaman yang memudahkan pengunjung menemukan pilihan tanpa kehilangan suasana ruang hijau.</p><details><summary>Catatan desain</summary><p>Hierarki halaman mengutamakan produk dan informasi praktis. Ini adalah mockup, bukan toko yang beroperasi.</p></details></div>
+            <div class="project-copy"><p class="category">Desain web · Konsep</p><h3>Ruang Tumbuh</h3><p>Rancangan toko tanaman yang memudahkan pengunjung menemukan pilihan tanpa kehilangan suasana ruang hijau.</p><details><summary aria-label="Catatan desain Ruang Tumbuh">Catatan desain</summary><p>Hierarki halaman mengutamakan produk dan informasi praktis. Ini adalah mockup, bukan toko yang beroperasi.</p></details></div>
           </article>
           <article class="project project-book">
             <figure class="artifact book"><img src="assets/jalan.svg" width="720" height="510" alt="Buku ilustrasi terbuka dengan lanskap, burung kecil, dan tata letak teks." loading="lazy" decoding="async"></figure>
-            <div class="project-copy"><p class="category">Editorial · Konsep</p><h3>Jalan Kecil</h3><p>Buku bergambar tentang kebiasaan memperhatikan hal-hal kecil di sekitar kita.</p><details><summary>Catatan desain</summary><p>Ilustrasi dan ruang kosong mengatur tempo membaca. Tiap bentang halaman menyediakan tempat bagi gambar dan teks untuk saling melengkapi.</p></details></div>
+            <div class="project-copy"><p class="category">Editorial · Konsep</p><h3>Jalan Kecil</h3><p>Buku bergambar tentang kebiasaan memperhatikan hal-hal kecil di sekitar kita.</p><details><summary aria-label="Catatan desain Jalan Kecil">Catatan desain</summary><p>Ilustrasi dan ruang kosong mengatur tempo membaca. Tiap bentang halaman menyediakan tempat bagi gambar dan teks untuk saling melengkapi.</p></details></div>
           </article>
         </div>
       </div>
@@ -103,17 +103,16 @@
         <div class="closing-copy chapter-copy">
           <h2 id="contact-title">Setiap karya bermula<br>dari <em>satu coretan.</em></h2>
           <p>Ingin punya portofolio yang menceritakan dirimu? Buat halamanmu bersama Lazarus Dev.</p>
-          <a href="https://lazarusdev.vercel.app/" class="button light-button">Buat portofoliomu <span aria-hidden="true">↗</span></a>
+          <a href="https://lazaruscorp.xyz/" class="button light-button">Buat portofoliomu</a>
         </div>
         <figure class="scene-art twilight-art" data-scene>
-          <img class="scene-image" src="assets/world/twilight.webp" width="1440" height="960" alt="Jalan pulang menuju studio dengan jendela hangat, bulan sabit dan kunang-kunang di senja." loading="lazy" decoding="async">
-          <img class="bird" src="assets/pipit.svg" width="64" height="64" alt="" aria-hidden="true">
+          <img class="scene-image" src="assets/world/twilight.webp" srcset="assets/small/twilight.webp 768w, assets/world/twilight.webp 1440w" sizes="(max-width: 760px) 100vw, (max-width: 1080px) 85vw, 60vw" width="1440" height="960" alt="Jalan pulang menuju studio dengan jendela hangat, bulan sabit dan kunang-kunang di senja." loading="lazy" decoding="async">
         </figure>
       </div>
     </section>
   </main>
   <footer class="footer">
-    <span>Storybook Kartun · Lazarus Dev</span><span>Persona dan karya adalah contoh fiktif.</span><a href="https://lazarusdev.vercel.app/#desain">Kembali ke galeri</a>
+    <span>Storybook Kartun · Lazarus Dev</span><span>Persona dan karya adalah contoh fiktif.</span><a href="https://lazaruscorp.xyz/#desain">Kembali ke galeri</a>
   </footer>
 </body>
 </html>

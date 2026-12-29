@@ -1,7 +1,7 @@
 @media (min-width:1800px){.hero-copy,.process-copy,.closing-copy{padding-left:var(--gutter)}}
 @media (max-width:1050px){.header-inner{gap:1rem;grid-template-columns:auto 1fr auto}.chapter-nav{justify-content:center;gap:.95rem}.hero-copy{padding-right:1.25rem}.hero-art{min-height:34rem}.process-copy,.closing-copy{padding-right:1.8rem}}
 @media (max-width:760px){
-  :root{--gutter:clamp(1rem,5vw,2rem);--bird-size:4.75rem}
+  :root{--gutter:clamp(1rem,5vw,2rem)}
   html{scroll-padding-top:.75rem}
   .header{position:relative}
   .header-inner{grid-template-columns:1fr auto;column-gap:.75rem;row-gap:.35rem;padding-block:.7rem}
@@ -14,7 +14,6 @@
   .hero-copy .lead{max-width:42ch}
   .hero-art{min-height:0;aspect-ratio:1.12;border-radius:0 0 24% 0 / 0 0 7% 0}
   .hero-art .scene-image{object-position:61% center}
-  .hero-art .bird{left:50%;bottom:9%}
   .chapter-foot{font-size:.875rem;align-items:flex-start;flex-direction:column;gap:.15rem;padding-block:.7rem}
   .about{padding:3.5rem 0}
   .about-layout{gap:2rem}
@@ -23,7 +22,6 @@
   .studio-art,.twilight-art{min-height:0;aspect-ratio:1.22;border-radius:0}
   .work{padding:3.75rem 0}
   .work-intro{align-items:flex-end;margin-bottom:2rem}
-  .work-bird{width:3.75rem;margin:0}
   .projects,.project-feature{grid-template-columns:minmax(0,1fr);gap:1rem}
   .projects{gap:2.5rem}
   .project-feature{grid-column:auto;padding-bottom:2rem}
@@ -37,11 +35,10 @@
   .chapter-nav a{padding-inline:.15rem}
   .hero-copy h1{font-size:clamp(2.45rem,9.8vw,3.1rem)}
   .work-intro{display:block;position:relative}
-  .work-bird{margin:.8rem 0 0}
   .steps li{grid-template-columns:1fr;gap:.3rem}
 }
 @media (max-height:520px) and (min-width:761px){.header{position:relative}html{scroll-padding-top:0}.hero-art,.studio-art,.twilight-art{min-height:29rem}.hero-copy{padding-block:2.5rem}}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.scene-image,.bird{transform:none!important}.scene-image{scale:1!important}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.scene-image{transform:none!important}.scene-image{scale:1!important}}
 h1,h2,h3,.wordmark,.gallery,.chapter-copy p,.project-copy p{overflow-wrap:anywhere}
 @media(max-width:760px){.header-inner{grid-template-columns:minmax(0,1fr) minmax(0,auto)}.wordmark{max-width:100%}.wordmark img{flex-shrink:0}.wordmark span{min-width:0}.gallery{max-width:100%}.chapter-nav a{max-width:100%}}
 
@@ -50,11 +47,34 @@ h1,h2,h3,.wordmark,.gallery,.chapter-copy p,.project-copy p{overflow-wrap:anywhe
   .chapter-copy>*{max-width:100%}
   .chapter-copy p,.project-copy p{max-width:min(100%,47ch)}
   .button,.chapter-foot a{display:inline-block;max-width:100%;overflow-wrap:anywhere}
-  .button span,.chapter-foot a span{display:inline;margin-inline-start:.2em}
   .button{padding-inline:clamp(.8rem,4vw,1.1rem)}
   .header-inner{display:flex;flex-wrap:wrap;justify-content:space-between}
   .header-inner .wordmark{flex:0 1 auto;min-width:0;max-width:100%}
   .header-inner .gallery{flex:0 1 auto;min-width:0;max-width:100%}
   .chapter-nav{order:3;flex-basis:100%;min-width:0}
   .work-intro,.about-copy,.process-copy,.closing-copy,.project-copy,.footer{min-width:0;overflow-wrap:anywhere}
+}
+
+h1,h2{text-wrap:balance}
+p{text-wrap:pretty}
+.closing :focus-visible,.footer :focus-visible{outline-color:var(--ochre)}
+summary:hover,details[open] summary{color:var(--rust);text-decoration:underline;text-underline-offset:.25em}
+.button:active{transform:translateY(1px)}
+@media(min-width:761px){
+  .journey-art{grid-area:1/1}
+  .about-copy{grid-area:1/2}
+  .work-intro>div{display:grid;grid-template-columns:1.05fr .95fr;align-items:end;gap:6vw;width:100%}
+  .work-intro p{margin:0;max-width:38ch}
+  .chapter-copy,.work-intro>div>*{min-width:0}
+}
+@media(max-width:760px){
+  .hero-art{aspect-ratio:1.43}
+  .hero-copy{gap:1rem;padding-bottom:1.5rem}
+  .hero-copy .intro-label{margin:0}
+  .journey-art{aspect-ratio:1.3}
+  .twilight-art{aspect-ratio:1.5}
+  .chapter-foot{gap:0}
+}
+@media(min-width:761px) and (min-height:521px) and (prefers-reduced-motion:no-preference){
+  [data-moving] .scene-image{--scene-scale:1.08}
 }

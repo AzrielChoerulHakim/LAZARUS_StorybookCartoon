@@ -12,13 +12,10 @@ test('scroll pose is bounded, deterministic and reversible',()=>{
   for(let i=-10;i<=110;i++){
     const p=pose(i/100);
     assert(Math.abs(p.image)<=15);
-    assert(Math.abs(p.x)<=24);
-    assert(Math.abs(p.y)<=8);
-    assert(Math.abs(p.rotation)<=4);
   }
 });
 test('static preference and mobile have exactly zero motion',()=>{
-  for(const p of [0,.5,1])assert.deepEqual(pose(p,true),{image:0,x:0,y:0,rotation:0});
+  for(const p of [0,.5,1])assert.deepEqual(pose(p,true),{image:0});
 });
 test('same chapter is selected on reverse, end and direct section positions',()=>{
   const ch=[{id:'home',top:-400,bottom:250},{id:'about',top:250,bottom:1100},{id:'work',top:1100,bottom:2100}];
@@ -31,9 +28,8 @@ test('same chapter is selected on reverse, end and direct section positions',()=
 test('scene update writes finite transform-only offsets',()=>{
   const props=new Map(),scene={style:{setProperty:(k,v)=>props.set(k,v)}};
   updateScene(scene,.8,false);
+  assert.equal(props.size,1);
   assert.equal(props.get('--scene-shift'),'9.00px');
-  assert.equal(props.get('--bird-x'),'14.40px');
   updateScene(scene,1,true);
   assert.equal(props.get('--scene-shift'),'0.00px');
-  assert.equal(props.get('--bird-rotate'),'0.00deg');
 });

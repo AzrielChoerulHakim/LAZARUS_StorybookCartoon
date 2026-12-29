@@ -3,12 +3,12 @@
   "orchestrationVersion": 1,
   "project": {
     "repository": "AzrielChoerulHakim/LAZARUS_StorybookCartoon",
-    "baseCommit": "388205694d30f06f14e9e31abd901d50931efdd2",
+    "baseCommit": "d67c0a3a40b4159f355b2ec584c4f5eca47deaa2",
     "osRevision": "c61978e023b07d218955dfaf85f8b443b4e1e4d6"
   },
   "task": {
-    "type": "new-design",
-    "objective": "Rekonstruksi total Storybook Kartun sebagai buku ilustrasi hidup, dari perjalanan Pipit hingga studio dan karya Nara.",
+    "type": "visual-revision",
+    "objective": "Refine Nara chapter rhythm, keep Pipit only in branding, improve mobile, motion, fonts and access.",
     "surfaces": [
       "ui",
       "motion",
@@ -42,14 +42,14 @@
     "preserve": [
       "Official Storybook direction foreshore",
       "Nara fictional persona, Pipit and three work concepts",
-      "Stable anchors and project notes, unchanged studio and gallery URLs",
+      "Stable anchors and project notes, preserve studio and gallery destinations via current domain",
       "Existing Vercel and GitHub Pages deployment configuration"
     ],
     "acceptance": [
       "Five chapters with original authored local illustrations, stable native reading order",
       "Native reversible motion, no forced scroll, static no-JS and reduced-motion experiences",
       "No horizontal overflow at six widths and landscape; all art and core navigation functional",
-      "Static build and browser regression before a single direct main push"
+      "Static build and browser regression on local refinement branch"
     ]
   },
   "visual": {
@@ -57,7 +57,7 @@
     "existingIdentity": "Storybook Kartun; original Pipit character and crayon illustration",
     "priorDirectionId": "foreshore",
     "rationale": "Storybook journey and an illustrator’s portfolio become one readable picture-book world.",
-    "changeAuthorization": "Owner requests from-zero reconstruction, retaining the official direction.",
+    "changeAuthorization": "Refine Nara chapter rhythm, keep Pipit only in branding, improve mobile, motion, fonts and access.",
     "designContract": "design-contract.json",
     "conceptMap": [
       {
@@ -121,11 +121,6 @@
         {
           "kind": "read",
           "target": "AzrielChoerulHakim/LAZARUS_StorybookCartoon"
-        },
-        {
-          "kind": "repo-write",
-          "target": "AzrielChoerulHakim/LAZARUS_StorybookCartoon",
-          "authorization": "Owner explicitly requested immediate reconstruction, commit and push directly to main on 2026-12-27; existing deployment hooks may run."
         }
       ]
     },
@@ -209,66 +204,18 @@
     }
   ],
   "delivery": {
-    "mode": "direct-main",
-    "authorization": "Owner explicitly requested immediate reconstruction, commit and push directly to main on 2026-12-27; existing deployment hooks may run."
+    "mode": "local",
+    "authorization": "Local branch only"
   },
   "qa": {
     "commit": "",
     "environment": "Local Node 24, Python 3.12, source checks; actual Chromium binary absent.",
-    "checks": [
-      {
-        "id": "project-checks",
-        "status": "pass",
-        "notes": "Static build and asset validation passed; four Node unit tests passed.",
-        "evidence": "qa/static-checks.log"
-      },
-      {
-        "id": "focused-regression",
-        "status": "pass",
-        "notes": "Motion math bounds, deterministic reverse travel, static fallback, chapter selection and transform output tested.",
-        "evidence": "qa/static-checks.log"
-      },
-      {
-        "id": "rendered-desktop-mobile",
-        "status": "not-tested",
-        "notes": "Browser unavailable locally; checked-in CI test pending."
-      },
-      {
-        "id": "accessibility",
-        "status": "not-tested",
-        "notes": "Browser unavailable locally; checked-in CI test pending."
-      },
-      {
-        "id": "anti-generic",
-        "status": "not-tested",
-        "notes": "Browser unavailable locally; checked-in CI test pending."
-      },
-      {
-        "id": "core-flow",
-        "status": "not-tested",
-        "notes": "Browser unavailable locally; checked-in CI test pending."
-      },
-      {
-        "id": "motion-fallback",
-        "status": "not-tested",
-        "notes": "Browser unavailable locally; checked-in CI test pending."
-      },
-      {
-        "id": "acceptance-review",
-        "status": "not-tested",
-        "notes": "Browser unavailable locally; checked-in CI test pending."
-      },
-      {
-        "id": "scope-diff",
-        "status": "not-tested",
-        "notes": "Browser unavailable locally; checked-in CI test pending."
-      }
-    ],
+    "checks": [],
     "limitations": [
       "Independent review unavailable; self-verification only.",
       "Browser executable absent; CDN download rejected HTTP 403; cloud browser localhost inaccessible HTTP 401.",
       "Formal render, mobile, accessibility, anti-generic and release gates not complete; existing CI browser regression configured but unobserved.",
-      "Owner expressly required direct main source push. No production deployment claim."
+      "Local review only. No publication."
     ]
   },
   "engineering": {
@@ -284,7 +231,7 @@
       }
     ],
     "rollback": {
-      "sourceCommit": "388205694d30f06f14e9e31abd901d50931efdd2",
+      "sourceCommit": "d67c0a3a40b4159f355b2ec584c4f5eca47deaa2",
       "procedure": "Revert reconstruction source commit on new commit; never force push.",
       "trigger": "Critical broken navigation, layout, loading or source regression.",
       "dataRecovery": "No server data or migration."

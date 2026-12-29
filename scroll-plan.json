@@ -14,8 +14,8 @@
   "evidence": [
     {
       "id": "F1",
-      "claim": "Original Pipit plus authored portfolio illustrations in user repository; newly commissioned generated original scenes.",
-      "source": "Base assets/, user-approved reconstruction; generated art commissioned in this session.",
+      "claim": "Original Pipit plus authored portfolio illustrations in user repository; existing R9 scenes.",
+      "source": "Base assets/, user-approved reconstruction; existing R9 artwork.",
       "status": "verified",
       "tags": [
         "licensed-media",
@@ -26,9 +26,9 @@
   "selections": [
     {
       "systemId": "depth-parallax-theatre",
-      "why": "The rural scenes have depth and the bird follows the world; limited displacement clarifies layered geography.",
+      "why": "The rural scenes have depth with a continuous rural path; limited displacement clarifies layered geography.",
       "readerBenefit": "See movement while retaining legible copy and stable artwork.",
-      "implementation": "Bounded transform of image and Pipit within clipped art figures using section progress; no animation loop at rest.",
+      "implementation": "Bounded transform of image within clipped art figures using section progress; no animation loop at rest.",
       "stateSource": "Single scroll and resize-driven requestAnimationFrame scheduler; active chapter from same frame.",
       "sourceBasis": "docs-reviewed",
       "evidenceIds": [
@@ -41,7 +41,7 @@
       "rejectionConsidered": "Native scrolling keeps text and controls available; no pinning theater or scroll snap.",
       "fallback": {
         "noJs": "Native anchors and complete static scenes in semantic HTML.",
-        "reducedMotion": "Zero displacement on images and Pipit; chapter index stays functional.",
+        "reducedMotion": "Zero displacement on images; chapter index stays functional.",
         "mobile": "Natural scrolling, no sticky nav, restrained or zero scene displacement."
       }
     },
@@ -62,7 +62,7 @@
       "rejectionConsidered": "Native scrolling keeps text and controls available; no pinning theater or scroll snap.",
       "fallback": {
         "noJs": "Native anchors and complete static scenes in semantic HTML.",
-        "reducedMotion": "Zero displacement on images and Pipit; chapter index stays functional.",
+        "reducedMotion": "Zero displacement on images; chapter index stays functional.",
         "mobile": "Natural scrolling, no sticky nav, restrained or zero scene displacement."
       }
     }
